@@ -10,31 +10,89 @@
 import React from "react";
 import ReactDOM from "react-dom/client";
 
-// React element
-const heading = React.createElement("h1", { key: 101, id: "heading-success", className: "heading" }, "Get started with react element", " get started with jsx", " one more child sdsd");
 
-
-// JSX => React.CreateElement => root(render)
-const headingWithJSX = <h2 key={102}>This is heading with JSX</h2>
-
-const Title  = () => <h2>This is title component</h2>
-const HeadingComponent = () => {
+// Header 
+const Header = () => {
   return (
-    <div key="103">
-      <div>This is text only</div>
-      <Title />
-      {Title()}
-      <h2 key={103}>
-        This is heading component with functional component
-      </h2>
-    </div> )
+    <div className="header">
+      <div className="logo-section">
+        <img className="logo" src={new URL('./assets/imgs/food-logo.jpg', import.meta.url).href} />
+      </div>
+      <div className="nav-items">
+        <ul>
+          <li>Home</li>
+          <li>About</li>
+          <li>Contact Us</li>
+          <li>Cart</li>
+        </ul>
+      </div>
+    </div>
+  )
 }
 
-const container =  (<div>
-  <h2>Container with </h2>
-  <HeadingComponent />
-</div>);
+const Search = () => {
+  return (
+    <div className="search">
+      <span>Search</span>
+    </div>
+  )
+}
+
+const RestaurentCard = () => {
+  return (
+    <div className="card">
+      <div >
+        <img className="card-image" src={new URL('./assets/imgs/food-logo.jpg', import.meta.url).href} />
+      </div>
+      <div className="card-content">
+        <div id="card-title">Makana food</div>
+        <div id="cuisine">Roti,Biryani, Indian food</div>
+        <div id="card-eta">35 minutes</div>
+        <div id="card-rating">4.2 start</div>
+      </div>
+    </div>
+  )
+}
+
+const Body = () => {
+  return (<div className="app-body">
+    <Search />
+    <div className="card-listing">
+
+
+      <RestaurentCard />
+      <RestaurentCard />
+      <RestaurentCard />
+      <RestaurentCard />
+      <RestaurentCard />
+      <RestaurentCard />
+      <RestaurentCard />
+      <RestaurentCard />
+      <RestaurentCard />
+      <RestaurentCard />
+      
+      <RestaurentCard />
+      <RestaurentCard />
+      <RestaurentCard />
+      <RestaurentCard />
+      <RestaurentCard />
+      <RestaurentCard />
+      <RestaurentCard />
+      <RestaurentCard />
+      <RestaurentCard />
+      <RestaurentCard />
+    </div>
+  </div>)
+}
+
+const AppLayout = () => {
+  return (
+    <div className="container">
+      <Header />
+      <Body />
+    </div>
+  )
+}
 
 const root = ReactDOM.createRoot(document.getElementById("root"));
-root.render(container);
-// root.render([heading,headingWithJSX,<HeadingComponent key={104} />]);
+root.render(<AppLayout />); 

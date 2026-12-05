@@ -1,7 +1,72 @@
 #container{
-    background-color: aqua;
+    background-color: #e0dada;
 }
 
-#heading-success{
-    color:green
+.header{
+    display: flex;
+    justify-content: space-between;
+    vertical-align: center;
+    border: 1px solid gray;
 }
+
+.logo {
+    height: 80px;
+    padding: 5px;
+}
+
+.nav-items > ul {
+    display: flex;
+}
+
+.nav-items > ul > li {
+    margin: 10px;
+    list-style: none;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.app-body{
+    margin: 5px;
+    padding: 5px;
+    background-color: rgb(230, 231, 222);
+    border-radius: 5px;
+    box-shadow: 0cm;
+}
+
+.card-listing{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+    height:250px;
+    width: 200px;
+    margin:5px;
+    padding: 5px;
+    background-color: #fff;
+    border-radius: 2px;
+    border: 1px solid transparent;
+    box-sizing: border-box;
+    
+}
+.card-image{
+    height: 150px;
+    width: 100%;
+    border-radius: 5px;
+}
+
+#card-title{
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.card-content{
+    line-height: 20px;
+}
+
+.card:hover{
+    border:grey;
+    cursor: pointer;
+}
+

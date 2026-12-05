@@ -29,3 +29,27 @@ npm i -D parcel
 
 
 React Element :React element is a object that describe what will be render on UI.
+
+
+
+
+
+
+
+
+
+
+https://foodfire-app.netlify.app/
+# https://www.swiggy.com/dapi/restaurants/list/v5?lat=24.7506755&lng=92.7954106&is-seo-homepage-enabled=true&page_type=DESKTOP_WEB_LISTING
+
+// App plaining 
+Conatiner
+    Header
+        Logo
+        Nav items
+    Body
+        Search with filter
+        Restaurent Card
+    Footer
+        Address, About link etc
+
