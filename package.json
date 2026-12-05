@@ -1,0 +1,25 @@
+{
+  "name": "namste-react-lst",
+  "version": "1.0.0",
+  "description": "Getting started with react js \r https://github.com/namastedev\r rm -rf .git\r ~ major update\r ^ minor update\r npm i -D parcel\r // Parcel is a buildler that cache, mignifies or compress over app",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vikaskumar340/React-js.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/vikaskumar340/React-js/issues"
+  },
+  "homepage": "https://github.com/vikaskumar340/React-js#readme",
+  "devDependencies": {
+    "parcel": "^2.16.4"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}

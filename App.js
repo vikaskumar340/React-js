@@ -7,29 +7,34 @@
 // Manipulate the HTML DOM using React
 
 // Create nested React Elements
+import React from "react";
+import ReactDOM from "react-dom/client";
 const heading = React.createElement(
   "h1",
   {
     id: "title",
+    key:101,
     style: {
       background:"red",
     },
     className:"title"
   },
-  "heading"
+  "heading first"
 );
 const heading1 = React.createElement(
   "h1",
   {
     id: "title",
+    key:102
   },
-  "heading1"
+  "heading second latest"
 );
 
 const container = React.createElement(
   "div",
   {
     id: "container",
+   
   },
   [heading, heading1]
 );
