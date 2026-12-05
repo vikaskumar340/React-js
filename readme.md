@@ -26,3 +26,6 @@ npm i -D parcel
 
 
     -- browserList in package.json to support older broswer
+
+
+React Element :React element is a object that describe what will be render on UI.

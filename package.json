@@ -3,7 +3,9 @@
   "version": "1.0.0",
   "description": "Getting started with react js \r https://github.com/namastedev\r rm -rf .git\r ~ major update\r ^ minor update\r npm i -D parcel\r // Parcel is a buildler that cache, mignifies or compress over app",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "jest",
+    "start":"parcel index.html",
+    "build":"parcel build index.html"
   },
   "repository": {
     "type": "git",
