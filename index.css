@@ -79,3 +79,16 @@
     cursor: pointer;
 }
 
+.search{
+    text-align: center;
+    margin-top: 5px;
+}
+
+button{
+    cursor: pointer;
+    padding: 5px;
+}
+
+.search-btn{
+    margin: 5px;
+}
