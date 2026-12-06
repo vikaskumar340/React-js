@@ -23,6 +23,7 @@
     list-style: none;
     font-size: 20px;
     font-weight: bold;
+    cursor: pointer;
 }
 
 .app-body{
@@ -33,15 +34,23 @@
     box-shadow: 0cm;
 }
 
-.card-listing{
+/* .card-listing{
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-}
+} */
+
+    .card-listing {
+        display: grid;
+        grid-template-columns:repeat(auto-fit, 250) ;
+        /* justify-content: left; */
+        gap: 4px 20px;
+        margin: 1em 4em 0em;;
+    }
 
 .card {
-    height:250px;
-    width: 200px;
+    /* height:280px; */
+    width: 250;
     margin:5px;
     padding: 5px;
     background-color: #fff;
