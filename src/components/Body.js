@@ -1,22 +1,66 @@
 import Search from "./Search";
 import RestaurentCard from "./RestaurentCard";
 import RestaurentList from "../utils/data.json";
-import { useState } from "react";
+import { useEffect, useState } from "react";
+import { DATA_API_URL } from "../utils/constants";
+import Simmer from "./Simmer";
 const Body = () => {
 
-    const [filteredRes, setfilteredRes] = useState(RestaurentList);
-    const filterTopRatedRest = () => {
-        const filteredData      = filteredRes.filter(({info}) => info.avgRatingString > 4);
+  const [filteredRes, setfilteredRes] = useState([]);
+  const [restaurantsData, setRestaurantsData] = useState([]);
+  const [loading, setLoading] = useState(false);
 
-        setfilteredRes(filteredData);
-    }
+  const resetFilter = () => setfilteredRes(restaurantsData);
 
-    const resetFilter = () => setfilteredRes(RestaurentList);
+  const filterTopRatedRest = () => {
+    resetFilter();
+    const filteredData = restaurantsData.filter(({ info }) => info.avgRatingString > 4);
+    setfilteredRes(filteredData);
+  }
+
+  // searchByText
+  const searchByText = (searchText) => {
+    resetFilter();
+    console.log(searchText);
+    if (searchText === "" || searchText === null || searchText === undefined) {
+      return true;
+    };
+    const filteredByText = restaurantsData.filter(({ info }) => info.name.toLowerCase().includes(searchText.toLowerCase()));
+    setfilteredRes(filteredByText);
+  }
+
+  const fetchData = () => {
+
+    setLoading(true);
+    const resData = fetch(`${DATA_API_URL}`).
+      then((data) => data.json()).then((res) => res);
+    resData.then((res) => {
+      let restaurants = res?.data?.cards?.[4]?.card?.card?.gridElements?.infoWithStyle?.restaurants || [];
+      setRestaurantsData(restaurants);
+      setfilteredRes(restaurants);
+      if (restaurants.length > 0) {
+        setLoading(false);
+      }
+    })
+  }
+
+
+  useEffect(() => {
+    console.log("useEffect called");
+    fetchData();
+  }, []);
+
+  console.log("body component rendered");
+
 
   return (<div className="app-body">
-    <Search filterTopRatedRest={filterTopRatedRest} resetFilter={resetFilter}/>
+
+    <Search filterTopRatedRest={filterTopRatedRest} searchByText={searchByText} resetFilter={resetFilter} />
+
+
+    {loading && <Simmer />}
     <div className="card-listing">
-      {filteredRes.map((resData) =>  { return <RestaurentCard key={resData?.info?.id}   resData={resData?.info} /> })}
+      {filteredRes.map((resData) => { return <RestaurentCard key={resData?.info?.id} resData={resData?.info} /> })}
     </div>
   </div>)
 }

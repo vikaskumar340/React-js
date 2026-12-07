@@ -92,3 +92,37 @@ button{
 .search-btn{
     margin: 5px;
 }
+
+.search-input{
+    height: 24px;
+    width: 30%;
+    border: 1px solid gray;
+}
+
+.search-input:focus-visible{
+    border: 1px solid gray;
+}
+
+.simmer-container{
+    /* display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 1em 4em 0; */
+
+    display: grid;
+        grid-template-columns:repeat(auto-fit, 250) ;
+        /* justify-content: left; */
+        gap: 4px 20px;
+        margin: 1em 4em 0em;;
+}
+
+.simmer-card{
+    height:280px;
+    width: 250;
+    margin:5px;
+    padding: 5px;
+    background-color: #fff;
+    border-radius: 2px;
+    border: 1px solid transparent;
+    box-sizing: border-box;
+}

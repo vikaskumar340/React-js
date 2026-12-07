@@ -1,4 +1,9 @@
+import { useState } from "react";
+
 const Header = () => {
+
+  const [isLogin, setIsLogin] = useState("Login");
+console.log("header rendered")
   return (
     <div className="header">
       <div className="logo-section">
@@ -10,6 +15,11 @@ const Header = () => {
           <li>About</li>
           <li>Contact Us</li>
           <li>Cart</li>
+          <li><button 
+          onClick={() => {
+            setIsLogin((prev) => prev === "Login" ? "Logout" : "Login")
+          }}
+          >{isLogin}</button></li>
         </ul>
       </div>
     </div>
@@ -17,3 +27,5 @@ const Header = () => {
 }
 
 export default Header;
+
+ 
