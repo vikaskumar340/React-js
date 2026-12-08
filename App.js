@@ -1,16 +1,46 @@
-// Manipulate the HTML DOM using Javscript
-// const heading = document.createElement("h1");
-// heading.innerHTML = "Namaste Everyone";
-// const root = document.getElementById("root");
-// root.appendChild(heading);
 
-// Manipulate the HTML DOM using React
 
-// Create nested React Elements
-// import React from "react";
 import ReactDOM from "react-dom/client";
+import { createBrowserRouter, RouterProvider } from "react-router-dom";
+
+
 import AppLayout from "./src/components/AppLayout";
+import Contact from "./src/components/pages/Contact";
+import About from "./src/components/pages/About";
+import Error from "./src/components/pages/Error";
+import Body from "./src/components/Body";
+import RestaurantsMenu from "./src/components/RestaurantsMenu";
+
+
+const router = createBrowserRouter([
+    {
+        path: "/",
+        element: <AppLayout />,
+        children: [
+            {
+                path: "/",
+                element: <Body />
+            },
+            {
+                path: "/about",
+                element: <About />,
+            },
+            {
+                path: "/contact",
+                element: <Contact />
+            },
+            {
+                path:"/restaurants/:resId",
+                element:<RestaurantsMenu />
+            }
+
+        ],
+        errorElement: <Error />
+    }
+
+]);
 
 
 const root = ReactDOM.createRoot(document.getElementById("root"));
-root.render(<AppLayout />); 
+root.render(<RouterProvider router={router} />);
+// root.render(<AppLayout />); 

@@ -53,3 +53,8 @@ Conatiner
     Footer
         Address, About link etc
 
+
+iisue  in react router resolved with : 
+npm uninstall react-router-dom
+npm install react-router-dom@6
+

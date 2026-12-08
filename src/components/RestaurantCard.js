@@ -1,7 +1,8 @@
+import { Link } from "react-router-dom";
 import {IMG_CDN} from "../utils/constants";
 
-const RestaurentCard = ({resData}) => {
-  const {name, cuisines, avgRatingString, costForTwo, cloudinaryImageId , areaName, locality, sla} = resData;
+const RestaurantCard = ({resData}) => {
+  const {id,name, cuisines, avgRatingString, costForTwo, cloudinaryImageId , areaName, locality, sla} = resData;
   const {slaString} = sla;
   return (
     <div className="card">
@@ -16,10 +17,11 @@ const RestaurentCard = ({resData}) => {
         {costForTwo && <div id="card-costing">{costForTwo}</div>}
         {avgRatingString && <div id="card-rating">{avgRatingString} star</div>}
         {areaName && <div id="card-rating">{locality} ({areaName ? areaName  : '-'})</div>}
+        <Link to={`restaurants/${id}`}> <button> show menu items...</button></Link>
 
       </div>
     </div>
   )
 }
 
-export default RestaurentCard;
+export default RestaurantCard;

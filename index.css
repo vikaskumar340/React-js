@@ -1,6 +1,17 @@
 #container{
     background-color: #e0dada;
 }
+.wrapper{
+    background: #efeded;
+    padding: 0px 5px;
+    border-radius: 5px;
+    min-height: 100vh;
+}
+
+.wrapper {
+    display: flow-root;
+}
+
 
 .header{
     display: flex;
@@ -26,13 +37,13 @@
     cursor: pointer;
 }
 
-.app-body{
+/* .app-body{
     margin: 5px;
     padding: 5px;
     background-color: rgb(230, 231, 222);
     border-radius: 5px;
     box-shadow: 0cm;
-}
+} */
 
 /* .card-listing{
     display: flex;
@@ -125,4 +136,49 @@ button{
     border-radius: 2px;
     border: 1px solid transparent;
     box-sizing: border-box;
+}
+
+.resInfo{
+    display: flex;
+    justify-content: space-around;
+    background-color: #fff;
+    margin-top: 20px;
+    border-radius: 10px;
+   
+}
+.resImg{
+    padding: 10px;
+    border-radius: 10px;
+}
+.res-menu-img{
+    height: 150px;
+    width: 200px;
+    border-radius: 5px;
+}
+
+.resMenu{
+    min-height: 50vh;
+    /* background-color: #ffffff; */
+     background-color: #efeded8a;
+    padding: 10px;
+    border-radius: 10px;
+    margin-top: 10px;
+
+}
+
+.menu-item{
+    display: flex;
+    justify-content: space-between;
+    /* background-color: #efeded8a; */
+    background-color: #ffffff;
+    width: 60%;
+    margin: 0 auto 5px;
+    padding:10px;
+    border-radius: 10px;
+}
+
+.menu-item-img{
+    height: 100px;
+    width: 100px;
+    border-radius: 5px;
 }

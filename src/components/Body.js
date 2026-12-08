@@ -1,6 +1,5 @@
 import Search from "./Search";
-import RestaurentCard from "./RestaurentCard";
-import RestaurentList from "../utils/data.json";
+import RestaurantCard from "./RestaurantCard"; 
 import { useEffect, useState } from "react";
 import { DATA_API_URL } from "../utils/constants";
 import Simmer from "./Simmer";
@@ -29,19 +28,31 @@ const Body = () => {
     setfilteredRes(filteredByText);
   }
 
-  const fetchData = () => {
+  const fetchData = async () => {
 
     setLoading(true);
     const resData = fetch(`${DATA_API_URL}`).
       then((data) => data.json()).then((res) => res);
     resData.then((res) => {
-      let restaurants = res?.data?.cards?.[4]?.card?.card?.gridElements?.infoWithStyle?.restaurants || [];
+      console.log(res?.data?.cards);
+      let restaurants = res?.data?.cards?.[1]?.card?.card?.gridElements?.infoWithStyle?.restaurants || [];
       setRestaurantsData(restaurants);
       setfilteredRes(restaurants);
+      console.log(restaurants.length);
       if (restaurants.length > 0) {
+
         setLoading(false);
       }
-    })
+    });
+
+    
+
+
+
+    // const menuData = await fetch(`https://www.swiggy.com/dapi/menu/pl?page-type=REGULAR_MENU&complete-menu=true&lat=12.9351929&lng=77.62448069999999&restaurantId=425&submitAction=ENTER`);
+ 
+
+
   }
 
 
@@ -60,7 +71,7 @@ const Body = () => {
 
     {loading && <Simmer />}
     <div className="card-listing">
-      {filteredRes.map((resData) => { return <RestaurentCard key={resData?.info?.id} resData={resData?.info} /> })}
+      {filteredRes.map((resData) => { return <RestaurantCard key={resData?.info?.id} resData={resData?.info} /> })}
     </div>
   </div>)
 }
