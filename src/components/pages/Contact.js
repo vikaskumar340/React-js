@@ -4,6 +4,7 @@ const Contact = () => {
             <h3>Cotact us</h3>
             <span>India</span>
             <p>Uttar pradesh</p>
+            <p>Alg</p>
         </div>
     )
 }
