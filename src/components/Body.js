@@ -3,24 +3,21 @@ import RestaurantCard from "./RestaurantCard";
 import { useEffect, useState } from "react";
 import { DATA_API_URL } from "../utils/constants";
 import Simmer from "./Simmer";
+import useRestaurant from "../utils/useRestaurant";
 const Body = () => {
 
-  const [filteredRes, setfilteredRes] = useState([]);
-  const [restaurantsData, setRestaurantsData] = useState([]);
-  const [loading, setLoading] = useState(false);
+  const [filteredRes, setfilteredRes]   = useState([]);
+  let {loading,restaurantsData, error } = useRestaurant();
 
   const resetFilter = () => setfilteredRes(restaurantsData);
-
   const filterTopRatedRest = () => {
     resetFilter();
     const filteredData = restaurantsData.filter(({ info }) => info.avgRatingString > 4);
     setfilteredRes(filteredData);
   }
 
-  // searchByText
   const searchByText = (searchText) => {
-    resetFilter();
-    console.log(searchText);
+    resetFilter(); 
     if (searchText === "" || searchText === null || searchText === undefined) {
       return true;
     };
@@ -28,48 +25,19 @@ const Body = () => {
     setfilteredRes(filteredByText);
   }
 
-  const fetchData = async () => {
-
-    setLoading(true);
-    const resData = fetch(`${DATA_API_URL}`).
-      then((data) => data.json()).then((res) => res);
-    resData.then((res) => {
-      console.log(res?.data?.cards);
-      let restaurants = res?.data?.cards?.[1]?.card?.card?.gridElements?.infoWithStyle?.restaurants || [];
-      setRestaurantsData(restaurants);
-      setfilteredRes(restaurants);
-      console.log(restaurants.length);
-      if (restaurants.length > 0) {
-
-        setLoading(false);
-      }
-    });
-
-    
-
-
-
-    // const menuData = await fetch(`https://www.swiggy.com/dapi/menu/pl?page-type=REGULAR_MENU&complete-menu=true&lat=12.9351929&lng=77.62448069999999&restaurantId=425&submitAction=ENTER`);
- 
-
-
-  }
-
 
   useEffect(() => {
-    console.log("useEffect called");
-    fetchData();
-  }, []);
+    console.log("use Effect called  in component");
+    setfilteredRes(restaurantsData);
+  }, [restaurantsData]);
 
   console.log("body component rendered");
 
 
   return (<div className="app-body">
-
     <Search filterTopRatedRest={filterTopRatedRest} searchByText={searchByText} resetFilter={resetFilter} />
-
-
     {loading && <Simmer />}
+    {error && <h2>Error in loading page...</h2>}
     <div className="card-listing">
       {filteredRes.map((resData) => { return <RestaurantCard key={resData?.info?.id} resData={resData?.info} /> })}
     </div>
