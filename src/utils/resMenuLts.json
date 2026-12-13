@@ -1,0 +1,9603 @@
+{
+"statusCode": 0,
+"data": {
+"statusMessage": "done successfully",
+"cards": [
+{
+"card": {
+"card": {
+"@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.TextBoxV2",
+"text": "Uttaranchal Foody",
+"headerStyling": {
+"textColor": "text_Highest_Emphasis",
+"textVariant": "header_H3_Black"
+}
+}
+}
+},
+{
+"card": {
+"card": {
+"@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.RestaurantBlTab",
+"tabs": [
+{
+"id": "Order Online",
+"title": "Order Online"
+}
+]
+}
+}
+},
+{
+"card": {
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Restaurant",
+"info": {
+"id": "1211479",
+"name": "Uttaranchal Foody",
+"city": "Faridabad",
+"slugs": {
+"restaurant": "uttaranchal-foody-greenfields_fbd-greenfields_fbd",
+"city": "faridabad"
+},
+"uniqueId": "e51e6528-4859-48c8-8fed-e84c17dc2d76",
+"cloudinaryImageId": "RX_THUMBNAIL/IMAGES/VENDOR/2025/9/20/4dddfedc-54e7-4e3b-97fe-5ab9b0335544_1211479.jpg",
+"locality": "Greenfields_FBD",
+"areaName": "Greenfields_FBD",
+"costForTwo": "25000",
+"costForTwoMessage": "₹250 for two",
+"cuisines": [
+"North Indian"
+],
+"avgRating": 3.4,
+"feeDetails": {
+"restaurantId": "1211479",
+"fees": [
+{}
+]
+},
+"parentId": "692695",
+"avgRatingString": "3.4",
+"totalRatingsString": "46 ratings",
+"sla": {
+"restaurantId": "1211479",
+"deliveryTime": 35,
+"minDeliveryTime": 30,
+"maxDeliveryTime": 35,
+"lastMileTravel": 1.6,
+"serviceability": "SERVICEABLE",
+"stressFactor": 1,
+"rainMode": "RAIN_MODE_NONE",
+"longDistance": "LONG_DISTANCE_NOT_LONG_DISTANCE",
+"zoneId": 750,
+"slaString": "30-35 MINS",
+"lastMileTravelString": "1.6 km",
+"iconType": "ICON_TYPE_EMPTY"
+},
+"availability": {
+"nextCloseTime": "2026-12-12 23:15:00",
+"visibility": true,
+"opened": true,
+"restaurantClosedMeta": {}
+},
+"aggregatedDiscountInfo": {
+"shortDescriptionList": [
+{
+"discountType": "FREE_DELIVERY",
+"operationType": "RESTAURANT"
+}
+],
+"descriptionList": [
+{
+"meta": "freedel",
+"discountType": "FREE_DELIVERY",
+"operationType": "RESTAURANT"
+}
+],
+"visible": true
+},
+"badges": {},
+"slugString": "uttaranchal-foody-greenfields_fbd-greenfields_fbd",
+"isOpen": true,
+"labels": [
+{
+"title": "Timings",
+"message": "null"
+},
+{
+"title": "Address",
+"message": "F-8 GROUND FLOOR MAIN TANKI ROAD HARSH VIHAR HARI NAGAR EXT PART III ,BADAR PUR,SARITA VIHAR,South East,Delhi-110044 "
+},
+{
+"title": "Cuisines",
+"message": "North Indian"
+}
+],
+"totalRatings": 46,
+"aggregatedDiscountInfoV2": {
+"shortDescriptionList": [
+{
+"discountType": "FREE_DELIVERY",
+"operationType": "RESTAURANT"
+}
+],
+"descriptionList": [
+{
+"meta": "freedel",
+"discountType": "FREE_DELIVERY",
+"operationType": "RESTAURANT"
+}
+]
+},
+"type": "F",
+"similarRestaurantAvailable": "false",
+"headerBanner": {
+"url": "swiggy://webview?is_external=false&webview_url=https://www.swiggy.com/restaurant-info/1211479"
+},
+"tradeCampaignHeadersV2": [
+{
+"discountType": "FREE_DELIVERY"
+}
+],
+"ratingSlab": "RATING_SLAB_4",
+"orderabilityCommunication": {
+"title": {},
+"subTitle": {},
+"message": {},
+"customIcon": {},
+"commsStyling": {}
+},
+"hasBestsellerItems": true,
+"cartOrderabilityNudgeBanner": {
+"parameters": {},
+"presentation": {}
+},
+"latLong": "28.5002433,77.3268729",
+"backgroundImageOverlayInfo": {},
+"featuredSectionInfo": {},
+"timingsInfo": {
+"status": "Open now",
+"message": "Closes 11:15 pm",
+"outletTiming": {
+"infoList": [
+{
+"title": "Monday",
+"subtitle": "11.30AM - 11.15PM",
+"titleColor": "text_high_emphasis",
+"subtitleColor": "text_high_emphasis"
+},
+{
+"title": "Tuesday",
+"subtitle": "11.30AM - 11.15PM",
+"titleColor": "text_high_emphasis",
+"subtitleColor": "text_high_emphasis"
+},
+{
+"title": "Wednesday",
+"subtitle": "11.30AM - 11.15PM",
+"titleColor": "text_high_emphasis",
+"subtitleColor": "text_high_emphasis"
+},
+{
+"title": "Thursday",
+"subtitle": "11.30AM - 11.15PM",
+"titleColor": "text_high_emphasis",
+"subtitleColor": "text_high_emphasis"
+},
+{
+"title": "Friday",
+"subtitle": "11.30AM - 11.15PM",
+"titleColor": "text_high_emphasis",
+"subtitleColor": "text_high_emphasis"
+},
+{
+"title": "Saturday",
+"subtitle": "11.30AM - 11.15PM",
+"titleColor": "primary",
+"subtitleColor": "primary"
+},
+{
+"title": "Sunday",
+"subtitle": "11.30AM - 11.15PM",
+"titleColor": "text_high_emphasis",
+"subtitleColor": "text_high_emphasis"
+}
+],
+"title": "Outlet timings"
+},
+"styleInfo": {
+"titleColor": "positive",
+"subtitleColor": "text_color_low_emphasis"
+}
+},
+"phone": "9773681530",
+"postalCode": "110044"
+},
+"analytics": {}
+},
+"relevance": {
+"type": "RELEVANCE_TYPE_CHECK_ORDERABILITY_AND_SHOW_MENU_OFFER_NUDGE",
+"sectionId": "MENU_ITEM_CART_UPDATE_POP_CROUTON"
+}
+}
+},
+{
+"groupedCard": {
+"cardGroupMap": {
+"REGULAR": {
+"cards": [
+{
+"card": {
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.MenuVegFilterAndBadge",
+"badges": {},
+"vegOnlyDetails": {
+"imageId": "AutoVegOnly_qkjowj",
+"title": "Showing only vegetarian options.",
+"description": "Tap on the VEG ONLY button to turn off the setting"
+},
+"topRatedFilter": {
+"attributes": {
+"displayText": "Ratings 4.0+"
+}
+},
+"kidsCategoryFilter": {
+"attributes": {
+"displayText": "Kids Favourites",
+"tooltip": {
+"enabled": true,
+"displayText": "Kids Favourites Filter applied. Remove this filter to see the full Menu."
+}
+}
+},
+"vegFilter": {
+"attributes": {
+"displayText": "VEG"
+}
+},
+"nonvegFilter": {
+"attributes": {
+"displayText": "NONVEG"
+}
+}
+},
+"relevance": {
+"type": "RELEVANCE_TYPE_ON_MENU_FILTER_TOGGLED",
+"sectionId": "MENU_FILTER_TOGGLE"
+}
+}
+},
+{
+"card": {
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.ItemCategory",
+"title": "Recommended",
+"itemCards": [
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641180",
+"name": "Aloo mutter",
+"category": "Veg And Dal Corner",
+"description": "North Indian curry of potatoes and green peas cooked in an onion and tomato gravy with spices.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/2/18/a432879b-65f8-499f-afa8-5156d1a19ff3_4d455c83-b696-4252-af31-f83f906581c8.JPG",
+"inStock": 1,
+"isVeg": 1,
+"price": 22000,
+"variants": {},
+"variantsV2": {},
+"addons": [
+{
+"groupId": "257803046",
+"groupName": "Naan",
+"choices": [
+{
+"id": "142017588",
+"name": "Butter naan",
+"price": 4000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017591",
+"name": "Plain naan",
+"price": 3000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+}
+],
+"itemAttribute": {
+"vegClassifier": "VEG"
+},
+"ribbon": {},
+"showImage": true,
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955032",
+"menuFilterIds": [
+"VEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "22000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641144",
+"name": "Tandoori malai chaap",
+"category": "Special Chaap Corner",
+"description": "Soya chaap marinated in cream, cheese and mild spices and roasted in a clay oven.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/1/27/1710aa05-667b-47f2-b62b-e2707eee03b0_42327d69-b205-4aa5-9070-615b7e92cffd.JPG",
+"inStock": 1,
+"isVeg": 1,
+"price": 15000,
+"variants": {
+"variantGroups": [
+{
+"groupId": "66152550",
+"name": "Quantity",
+"variations": [
+{
+"name": "Half",
+"default": 1,
+"id": "200212915",
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"name": "Full",
+"price": 11000,
+"id": "200212916",
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+]
+}
+]
+},
+"variantsV2": {},
+"addons": [
+{
+"groupId": "257802643",
+"groupName": "Roti",
+"choices": [
+{
+"id": "142017575",
+"name": "Missi roti",
+"price": 5000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017583",
+"name": "Butter roti",
+"price": 1500,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017587",
+"name": "Tandoori roti",
+"price": 1300,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+},
+{
+"groupId": "257802641",
+"groupName": "Paratha",
+"choices": [
+{
+"id": "142017584",
+"name": "Lachha paratha",
+"price": 4000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+}
+],
+"itemAttribute": {
+"vegClassifier": "VEG"
+},
+"ribbon": {},
+"showImage": true,
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {
+"rating": "2.9",
+"ratingCount": "14 ratings",
+"ratingCountV2": "14"
+},
+"ratingsPresentationConfig": {
+"bgGradient": {
+"colours": [
+"#FFF0CD",
+"#00FFFFFF"
+],
+"gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+},
+"ratingIconColor": "rating_low",
+"ratingTextColor": "rating_low",
+"ratingCountTextColor": "rating_low",
+"ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+"ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+}
+},
+"parentId": "110955151",
+"menuFilterIds": [
+"VEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "15000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641268",
+"name": "Pudhina paratha",
+"category": "Roti Corner",
+"description": "Whole wheat layered flatbread flavoured with mint and cooked on a griddle.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/2/6/70ab7d3e-568c-4109-87b9-bb7588799df9_ff3cfe7e-5c0b-4e7a-b0f8-26db691cd0aa.JPG",
+"inStock": 1,
+"isVeg": 1,
+"price": 8500,
+"variants": {},
+"variantsV2": {},
+"itemAttribute": {
+"vegClassifier": "VEG"
+},
+"ribbon": {},
+"showImage": true,
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955139",
+"menuFilterIds": [
+"VEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "8500",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641149",
+"name": "Veg singapuri noodles",
+"category": "Noodles",
+"description": "Thin rice noodles stir-fried with vegetables and curry powder for a mildly spiced, Singapore-style flavour.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/2/6/51fa4047-42bd-41ea-9e98-4a4c033abfa2_f072cbe9-0029-4527-96c9-371b8ab463a7.JPG",
+"inStock": 1,
+"isVeg": 1,
+"price": 15000,
+"variants": {},
+"variantsV2": {},
+"itemAttribute": {
+"vegClassifier": "VEG"
+},
+"ribbon": {},
+"showImage": true,
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {
+"rating": "2.5",
+"ratingCount": "7 ratings",
+"ratingCountV2": "7"
+},
+"ratingsPresentationConfig": {
+"bgGradient": {
+"colours": [
+"#FFF0CD",
+"#00FFFFFF"
+],
+"gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+},
+"ratingIconColor": "rating_low",
+"ratingTextColor": "rating_low",
+"ratingCountTextColor": "rating_low",
+"ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+"ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+}
+},
+"parentId": "110955164",
+"menuFilterIds": [
+"VEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "15000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641273",
+"name": "Handi chicken",
+"category": "Non Veg Gravy Corner",
+"description": "Chicken slow-cooked in a clay pot-style handi with a spiced onion and tomato gravy.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/2/19/5b8e501f-f543-4af2-96ab-2cb8fdbadcdf_bf641261-8452-4c71-ae90-871a04ef0f5c.JPG",
+"inStock": 1,
+"price": 50000,
+"variants": {},
+"variantsV2": {},
+"itemAttribute": {
+"vegClassifier": "NONVEG"
+},
+"ribbon": {},
+"showImage": true,
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955084",
+"menuFilterIds": [
+"NONVEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "50000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641285",
+"name": "Chicken do pyaja",
+"category": "Non Veg Gravy Corner",
+"description": "Chicken cooked with a generous amount of onions in a spiced gravy.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/1/22/70384067-9b69-4f67-a38c-2a85b9697a3c_cdda89a8-5b4a-4df7-b6a7-500341e8dd45.JPG",
+"inStock": 1,
+"price": 35000,
+"variants": {
+"variantGroups": [
+{
+"groupId": "66152600",
+"name": "Quantity",
+"variations": [
+{
+"name": "Half",
+"default": 1,
+"id": "200213015",
+"inStock": 1,
+"isEnabled": 1
+},
+{
+"name": "Full",
+"price": 30000,
+"id": "200213016",
+"inStock": 1,
+"isEnabled": 1
+}
+]
+}
+]
+},
+"variantsV2": {},
+"addons": [
+{
+"groupId": "257802884",
+"groupName": "Naan",
+"choices": [
+{
+"id": "142017588",
+"name": "Butter naan",
+"price": 4000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017591",
+"name": "Plain naan",
+"price": 3000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+}
+],
+"itemAttribute": {
+"vegClassifier": "NONVEG"
+},
+"ribbon": {},
+"showImage": true,
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955047",
+"menuFilterIds": [
+"NONVEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "35000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641167",
+"name": "Paneer do payaza",
+"category": "Veg Gravy Corner",
+"description": "North Indian paneer preparation cooked with generous amounts of onion in two forms, in a spiced tomato-based gravy.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/2/6/76dfc8d7-89ae-440f-acbe-237d6cc58612_01f842c8-558c-4688-b459-24ba7d4215e7.JPG",
+"inStock": 1,
+"isVeg": 1,
+"price": 22000,
+"variants": {
+"variantGroups": [
+{
+"groupId": "66152561",
+"name": "Quantity",
+"variations": [
+{
+"name": "Half",
+"default": 1,
+"id": "200212937",
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"name": "Full",
+"price": 12000,
+"id": "200212938",
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+]
+}
+]
+},
+"variantsV2": {},
+"addons": [
+{
+"groupId": "257803103",
+"groupName": "Naan",
+"choices": [
+{
+"id": "142017588",
+"name": "Butter naan",
+"price": 4000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017591",
+"name": "Plain naan",
+"price": 3000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+}
+],
+"itemAttribute": {
+"vegClassifier": "VEG"
+},
+"ribbon": {},
+"showImage": true,
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955123",
+"menuFilterIds": [
+"VEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "22000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641182",
+"name": "Veg. pulao",
+"category": "Pulao",
+"description": "Basmati rice cooked with mixed vegetables and mild whole spices until fragrant.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/1/29/ca1bd23f-3591-41dd-9013-9ec960f511b5_cd109be4-80aa-4efe-be8a-90e50fd7eac9.JPG",
+"inStock": 1,
+"isVeg": 1,
+"price": 18000,
+"variants": {},
+"variantsV2": {},
+"addons": [
+{
+"groupId": "257803464",
+"groupName": "Raita",
+"choices": [
+{
+"id": "142017589",
+"name": "Mix raita",
+"price": 8000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+}
+],
+"itemAttribute": {
+"vegClassifier": "VEG"
+},
+"ribbon": {},
+"showImage": true,
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955161",
+"menuFilterIds": [
+"VEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_final_price": "0",
+"swiggy_listing_price": "18000"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641186",
+"name": "Veg. biryani",
+"category": "Pulao",
+"description": "Basmati rice layered with mixed vegetables, whole spices and herbs, and slow-cooked until fragrant.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/2/8/e17f8fb5-52f0-4f61-b62a-3478e68b6c8f_d1798d09-6f36-452e-a9cc-bb54ee97c792.JPG",
+"inStock": 1,
+"isVeg": 1,
+"price": 22000,
+"variants": {},
+"variantsV2": {},
+"addons": [
+{
+"groupId": "257802813",
+"groupName": "Raita",
+"choices": [
+{
+"id": "142017578",
+"name": "Boondi raita",
+"price": 7000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+},
+{
+"groupId": "257802810",
+"groupName": "Kebab",
+"choices": [
+{
+"id": "142017580",
+"name": "Chicken seekh kabab",
+"price": 18000,
+"inStock": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+}
+],
+"itemAttribute": {
+"vegClassifier": "VEG"
+},
+"ribbon": {},
+"showImage": true,
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955154",
+"menuFilterIds": [
+"VEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "22000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641195",
+"name": "Chicken haryali tikka",
+"category": "Non Vegetarian",
+"description": "Chicken marinated in mint, coriander and green chilli paste and cooked in a clay oven.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/2/19/504a3e4d-668b-439f-a2a0-5bedf97276ee_69d9f4a7-0a69-4ad8-ae91-ec53b0a3b9ad.JPG",
+"inStock": 1,
+"price": 25000,
+"variants": {
+"variantGroups": [
+{
+"groupId": "66152571",
+"name": "Quantity",
+"variations": [
+{
+"name": "Half",
+"default": 1,
+"id": "200212957",
+"inStock": 1,
+"isEnabled": 1
+},
+{
+"name": "Full",
+"price": 20000,
+"id": "200212958",
+"inStock": 1,
+"isEnabled": 1
+}
+]
+}
+]
+},
+"variantsV2": {},
+"addons": [
+{
+"groupId": "257802654",
+"groupName": "Roti",
+"choices": [
+{
+"id": "142017575",
+"name": "Missi roti",
+"price": 5000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017583",
+"name": "Butter roti",
+"price": 1500,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017587",
+"name": "Tandoori roti",
+"price": 1300,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+},
+{
+"groupId": "257802650",
+"groupName": "Naan",
+"choices": [
+{
+"id": "142017588",
+"name": "Butter naan",
+"price": 4000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017591",
+"name": "Plain naan",
+"price": 3000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+}
+],
+"itemAttribute": {
+"vegClassifier": "NONVEG"
+},
+"ribbon": {},
+"showImage": true,
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955050",
+"menuFilterIds": [
+"NONVEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "25000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+}
+],
+"type": "CATEGORY_TYPE_RECOMMENDED",
+"subtitleSuffix": {},
+"categoryId": "-1"
+}
+}
+},
+{
+"card": {
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.ItemCategory",
+"title": "Veg Gravy Corner",
+"itemCards": [
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641160",
+"name": "Kadai paneer",
+"category": "Veg Gravy Corner",
+"description": "Cottage cheese cooked with onion, capsicum and tomato in a robust gravy of freshly ground coriander and red chilli.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/10/15/e829d3d8-07fd-474c-bb94-fc3e969fc2a5_3efc22ec-f03f-4a56-87f1-ad22f21d8344.JPG",
+"inStock": 1,
+"isVeg": 1,
+"price": 18000,
+"variants": {
+"variantGroups": [
+{
+"groupId": "66152554",
+"name": "Quantity",
+"variations": [
+{
+"name": "Half",
+"default": 1,
+"id": "200212923",
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"name": "Full",
+"price": 12000,
+"id": "200212924",
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+]
+}
+]
+},
+"variantsV2": {},
+"addons": [
+{
+"groupId": "257803170",
+"groupName": "Naan",
+"choices": [
+{
+"id": "142017588",
+"name": "Butter naan",
+"price": 4000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017591",
+"name": "Plain naan",
+"price": 3000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+}
+],
+"itemAttribute": {
+"vegClassifier": "VEG"
+},
+"ribbon": {
+"text": "Bestseller",
+"textColor": "#ffffff",
+"topBackgroundColor": "#d53d4c",
+"bottomBackgroundColor": "#b02331"
+},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"isBestseller": true,
+"ratings": {
+"aggregatedRating": {
+"rating": "4.4",
+"ratingCount": "5 ratings",
+"ratingCountV2": "5"
+},
+"ratingsPresentationConfig": {
+"bgGradient": {
+"colours": [
+"#C8F9E5",
+"#00FFFFFF"
+],
+"gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+},
+"ratingIconColor": "rating_very_good",
+"ratingTextColor": "rating_very_good",
+"ratingCountTextColor": "rating_very_good",
+"ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+"ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+}
+},
+"parentId": "110955094",
+"menuFilterIds": [
+"bestseller",
+"VEG",
+"toprated"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "18000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641161",
+"name": "Shahi paneer",
+"category": "Veg Gravy Corner",
+"description": "Cottage cheese in a rich, mildly sweet gravy of tomato, cashew and cream, finished with aromatic spices.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/10/15/9d26c6be-d0f3-43c4-be52-fbb2cf590d2d_b28f27f3-771c-40ca-bff6-16418b3d5c18.JPG",
+"inStock": 1,
+"isVeg": 1,
+"price": 18000,
+"variants": {
+"variantGroups": [
+{
+"groupId": "66152555",
+"name": "Quantity",
+"variations": [
+{
+"name": "Half",
+"default": 1,
+"id": "200212925",
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"name": "Full",
+"price": 12000,
+"id": "200212926",
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+]
+}
+]
+},
+"variantsV2": {},
+"addons": [
+{
+"groupId": "257803303",
+"groupName": "Naan",
+"choices": [
+{
+"id": "142017588",
+"name": "Butter naan",
+"price": 4000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017591",
+"name": "Plain naan",
+"price": 3000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+}
+],
+"itemAttribute": {
+"vegClassifier": "VEG"
+},
+"ribbon": {
+"text": "Bestseller",
+"textColor": "#ffffff",
+"topBackgroundColor": "#d53d4c",
+"bottomBackgroundColor": "#b02331"
+},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"isBestseller": true,
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955144",
+"menuFilterIds": [
+"bestseller",
+"VEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "18000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641169",
+"name": "Butter paneer masala",
+"category": "Veg Gravy Corner",
+"description": "Paneer simmered in a creamy tomato and butter gravy with mild spices.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/10/15/6e9a59de-ad07-457e-9c5e-bef0de4c1978_e23ebe32-a994-41b9-b461-e14a009bf52f.JPG",
+"inStock": 1,
+"isVeg": 1,
+"price": 18000,
+"variants": {
+"variantGroups": [
+{
+"groupId": "66152563",
+"name": "Quantity",
+"variations": [
+{
+"name": "Half",
+"default": 1,
+"id": "200212941",
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"name": "Full",
+"price": 12000,
+"id": "200212942",
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+]
+}
+]
+},
+"variantsV2": {},
+"addons": [
+{
+"groupId": "257803312",
+"groupName": "Naan",
+"choices": [
+{
+"id": "142017588",
+"name": "Butter naan",
+"price": 4000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017591",
+"name": "Plain naan",
+"price": 3000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+}
+],
+"itemAttribute": {
+"vegClassifier": "VEG"
+},
+"ribbon": {
+"text": "Bestseller",
+"textColor": "#ffffff",
+"topBackgroundColor": "#d53d4c",
+"bottomBackgroundColor": "#b02331"
+},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"isBestseller": true,
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955038",
+"menuFilterIds": [
+"bestseller",
+"VEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "18000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641163",
+"name": "Paneer lababdar",
+"category": "Veg Gravy Corner",
+"description": "Cottage cheese in a rich, creamy tomato and onion gravy with butter and aromatic spices.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/10/15/500971ce-da62-459d-9266-d113fd794f33_202f8cf2-4af9-4444-a941-3ef6bed0a65f.JPG",
+"inStock": 1,
+"isVeg": 1,
+"price": 18000,
+"variants": {
+"variantGroups": [
+{
+"groupId": "66152557",
+"name": "Quantity",
+"variations": [
+{
+"name": "Half",
+"default": 1,
+"id": "200212929",
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"name": "Full",
+"price": 12000,
+"id": "200212930",
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+]
+}
+]
+},
+"variantsV2": {},
+"addons": [
+{
+"groupId": "257802973",
+"groupName": "Naan",
+"choices": [
+{
+"id": "142017588",
+"name": "Butter naan",
+"price": 4000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017591",
+"name": "Plain naan",
+"price": 3000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+}
+],
+"itemAttribute": {
+"vegClassifier": "VEG"
+},
+"ribbon": {
+"text": "Bestseller",
+"textColor": "#ffffff",
+"topBackgroundColor": "#d53d4c",
+"bottomBackgroundColor": "#b02331"
+},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"isBestseller": true,
+"ratings": {
+"aggregatedRating": {
+"rating": "3.9",
+"ratingCount": "3 ratings",
+"ratingCountV2": "3"
+},
+"ratingsPresentationConfig": {
+"bgGradient": {
+"colours": [
+"#D9EFEC",
+"#00FFFFFF"
+],
+"gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+},
+"ratingIconColor": "rating_medium",
+"ratingTextColor": "rating_medium",
+"ratingCountTextColor": "rating_medium",
+"ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+"ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+}
+},
+"parentId": "110955127",
+"menuFilterIds": [
+"bestseller",
+"VEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_final_price": "0",
+"swiggy_listing_price": "18000"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641167",
+"name": "Paneer do payaza",
+"category": "Veg Gravy Corner",
+"description": "North Indian paneer preparation cooked with generous amounts of onion in two forms, in a spiced tomato-based gravy.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/2/6/76dfc8d7-89ae-440f-acbe-237d6cc58612_01f842c8-558c-4688-b459-24ba7d4215e7.JPG",
+"inStock": 1,
+"isVeg": 1,
+"price": 22000,
+"variants": {
+"variantGroups": [
+{
+"groupId": "66152561",
+"name": "Quantity",
+"variations": [
+{
+"name": "Half",
+"default": 1,
+"id": "200212937",
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"name": "Full",
+"price": 12000,
+"id": "200212938",
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+]
+}
+]
+},
+"variantsV2": {},
+"addons": [
+{
+"groupId": "257803103",
+"groupName": "Naan",
+"choices": [
+{
+"id": "142017588",
+"name": "Butter naan",
+"price": 4000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017591",
+"name": "Plain naan",
+"price": 3000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+}
+],
+"itemAttribute": {
+"vegClassifier": "VEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955123",
+"menuFilterIds": [
+"VEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "22000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641174",
+"name": "Kadai chaap",
+"category": "Veg Gravy Corner",
+"description": "Soya chaap cooked with onion, capsicum and tomato in a robust gravy of freshly ground coriander and red chilli.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/11/3/3177ffca-b750-46c8-94a2-6d7f6077a08a_8389e7c2-dfda-42ed-b49c-7bbd0270f743.JPG",
+"inStock": 1,
+"isVeg": 1,
+"price": 18000,
+"variants": {
+"variantGroups": [
+{
+"groupId": "66152568",
+"name": "Quantity",
+"variations": [
+{
+"name": "Half",
+"default": 1,
+"id": "200212951",
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"name": "Full",
+"price": 12000,
+"id": "200212952",
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+]
+}
+]
+},
+"variantsV2": {},
+"addons": [
+{
+"groupId": "257802807",
+"groupName": "Roti",
+"choices": [
+{
+"id": "142017575",
+"name": "Missi roti",
+"price": 5000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017583",
+"name": "Butter roti",
+"price": 1500,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017587",
+"name": "Tandoori roti",
+"price": 1300,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+},
+{
+"groupId": "257802803",
+"groupName": "Paratha",
+"choices": [
+{
+"id": "142017584",
+"name": "Lachha paratha",
+"price": 4000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+}
+],
+"itemAttribute": {
+"vegClassifier": "VEG"
+},
+"ribbon": {
+"text": "Bestseller",
+"textColor": "#ffffff",
+"topBackgroundColor": "#d53d4c",
+"bottomBackgroundColor": "#b02331"
+},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"isBestseller": true,
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955092",
+"menuFilterIds": [
+"bestseller",
+"VEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_final_price": "0",
+"swiggy_listing_price": "18000"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641168",
+"name": "Masala chaap butter",
+"category": "Veg Gravy Corner",
+"inStock": 1,
+"isVeg": 1,
+"price": 18000,
+"variants": {
+"variantGroups": [
+{
+"groupId": "66152562",
+"name": "Quantity",
+"variations": [
+{
+"name": "Half",
+"default": 1,
+"id": "200212939",
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"name": "Full",
+"price": 12000,
+"id": "200212940",
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+]
+}
+]
+},
+"variantsV2": {},
+"addons": [
+{
+"groupId": "257802795",
+"groupName": "Paratha",
+"choices": [
+{
+"id": "142017584",
+"name": "Lachha paratha",
+"price": 4000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+},
+{
+"groupId": "257802797",
+"groupName": "Roti",
+"choices": [
+{
+"id": "142017575",
+"name": "Missi roti",
+"price": 5000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017583",
+"name": "Butter roti",
+"price": 1500,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017587",
+"name": "Tandoori roti",
+"price": 1300,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+}
+],
+"itemAttribute": {
+"vegClassifier": "VEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955104",
+"menuFilterIds": [
+"VEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "18000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641162",
+"name": "Paneer pasanda",
+"category": "Veg Gravy Corner",
+"description": "Cottage cheese stuffed with dry fruits and served in a rich, creamy cashew and onion gravy.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/10/27/ffda5b0f-e237-4704-b96c-1deb70e8978f_de10cd70-6974-419e-ac72-4cfa8893676f.JPG",
+"inStock": 1,
+"isVeg": 1,
+"price": 25000,
+"variants": {
+"variantGroups": [
+{
+"groupId": "66152556",
+"name": "Quantity",
+"variations": [
+{
+"name": "Half",
+"default": 1,
+"id": "200212927",
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"name": "Full",
+"price": 12000,
+"id": "200212928",
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+]
+}
+]
+},
+"variantsV2": {},
+"addons": [
+{
+"groupId": "257802925",
+"groupName": "Naan",
+"choices": [
+{
+"id": "142017588",
+"name": "Butter naan",
+"price": 4000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017591",
+"name": "Plain naan",
+"price": 3000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+}
+],
+"itemAttribute": {
+"vegClassifier": "VEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955130",
+"menuFilterIds": [
+"VEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "25000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641170",
+"name": "Methi malai paneer",
+"category": "Veg Gravy Corner",
+"description": "Paneer cooked in a creamy gravy with fenugreek leaves, with a mild flavour.",
+"inStock": 1,
+"isVeg": 1,
+"price": 22000,
+"variants": {
+"variantGroups": [
+{
+"groupId": "66152564",
+"name": "Quantity",
+"variations": [
+{
+"name": "Half",
+"default": 1,
+"id": "200212943",
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"name": "Full",
+"price": 12000,
+"id": "200212944",
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+]
+}
+]
+},
+"variantsV2": {},
+"addons": [
+{
+"groupId": "257803319",
+"groupName": "Naan",
+"choices": [
+{
+"id": "142017588",
+"name": "Butter naan",
+"price": 4000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017591",
+"name": "Plain naan",
+"price": 3000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+}
+],
+"itemAttribute": {
+"vegClassifier": "VEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955108",
+"menuFilterIds": [
+"VEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_final_price": "0",
+"swiggy_listing_price": "22000"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641171",
+"name": "Adarki paneer",
+"category": "Veg Gravy Corner",
+"inStock": 1,
+"isVeg": 1,
+"price": 18000,
+"variants": {
+"variantGroups": [
+{
+"groupId": "66152565",
+"name": "Quantity",
+"variations": [
+{
+"name": "Half",
+"default": 1,
+"id": "200212945",
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"name": "Full",
+"price": 12000,
+"id": "200212946",
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+]
+}
+]
+},
+"variantsV2": {},
+"addons": [
+{
+"groupId": "257802928",
+"groupName": "Naan",
+"choices": [
+{
+"id": "142017588",
+"name": "Butter naan",
+"price": 4000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017591",
+"name": "Plain naan",
+"price": 3000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+}
+],
+"itemAttribute": {
+"vegClassifier": "VEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955029",
+"menuFilterIds": [
+"VEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "18000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641166",
+"name": "Malai kofta",
+"category": "Veg Gravy Corner",
+"description": "Soft fried dumplings of potato and cottage cheese served in a creamy, mildly sweet cashew and tomato gravy.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/10/15/bcc9964a-a73d-4caa-a44e-6850a41c1aef_00d20fc6-7434-43bb-88b7-7ff530f9a64a.JPG",
+"inStock": 1,
+"isVeg": 1,
+"price": 18000,
+"variants": {
+"variantGroups": [
+{
+"groupId": "66152560",
+"name": "Quantity",
+"variations": [
+{
+"name": "Half",
+"default": 1,
+"id": "200212935",
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"name": "Full",
+"price": 12000,
+"id": "200212936",
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+]
+}
+]
+},
+"variantsV2": {},
+"addons": [
+{
+"groupId": "257803033",
+"groupName": "Naan",
+"choices": [
+{
+"id": "142017588",
+"name": "Butter naan",
+"price": 4000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017591",
+"name": "Plain naan",
+"price": 3000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+}
+],
+"itemAttribute": {
+"vegClassifier": "VEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955102",
+"menuFilterIds": [
+"VEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "18000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641165",
+"name": "Mutter paneer",
+"category": "Veg Gravy Corner",
+"description": "North Indian preparation of cottage cheese and green peas in a spiced onion and tomato gravy.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/11/3/86e43770-31cf-439c-97f8-297a41bbb131_037ae180-701e-489a-a7d0-1ff30e048305.JPG",
+"inStock": 1,
+"isVeg": 1,
+"price": 18000,
+"variants": {
+"variantGroups": [
+{
+"groupId": "66152559",
+"name": "Quantity",
+"variations": [
+{
+"name": "Half",
+"default": 1,
+"id": "200212933",
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"name": "Full",
+"price": 12000,
+"id": "200212934",
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+]
+}
+]
+},
+"variantsV2": {},
+"addons": [
+{
+"groupId": "257803097",
+"groupName": "Naan",
+"choices": [
+{
+"id": "142017588",
+"name": "Butter naan",
+"price": 4000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017591",
+"name": "Plain naan",
+"price": 3000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+}
+],
+"itemAttribute": {
+"vegClassifier": "VEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955114",
+"menuFilterIds": [
+"VEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "18000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641173",
+"name": "Paneer makhni",
+"category": "Veg Gravy Corner",
+"description": "Paneer in a creamy tomato and butter gravy with mild spices.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/10/9/2642516b-6dee-480e-b76c-a5e0d2410d7e_da6f1bf3-6be2-4b74-ac41-429fa3cb6f39.JPG",
+"inStock": 1,
+"isVeg": 1,
+"price": 18000,
+"variants": {
+"variantGroups": [
+{
+"groupId": "66152567",
+"name": "Quantity",
+"variations": [
+{
+"name": "Half",
+"default": 1,
+"id": "200212949",
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"name": "Full",
+"price": 12000,
+"id": "200212950",
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+]
+}
+]
+},
+"variantsV2": {},
+"addons": [
+{
+"groupId": "257803181",
+"groupName": "Naan",
+"choices": [
+{
+"id": "142017588",
+"name": "Butter naan",
+"price": 4000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017591",
+"name": "Plain naan",
+"price": 3000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+}
+],
+"itemAttribute": {
+"vegClassifier": "VEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955128",
+"menuFilterIds": [
+"VEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "18000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641159",
+"name": "Paneer tikka butter masala",
+"category": "Veg Gravy Corner",
+"description": "Grilled paneer tikka simmered in a creamy tomato and butter gravy with mild spices.",
+"inStock": 1,
+"isVeg": 1,
+"price": 20000,
+"variants": {
+"variantGroups": [
+{
+"groupId": "66152553",
+"name": "Quantity",
+"variations": [
+{
+"name": "Half",
+"default": 1,
+"id": "200212921",
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"name": "Full",
+"price": 20000,
+"id": "200212922",
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+]
+}
+]
+},
+"variantsV2": {},
+"itemAttribute": {
+"vegClassifier": "VEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955135",
+"menuFilterIds": [
+"VEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "20000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641164",
+"name": "Paneer bhujiya",
+"category": "Veg Gravy Corner",
+"description": "Scrambled paneer cooked with onion, tomato and spices.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/10/15/272ac27e-b4a1-461c-85b5-3d2df7a2e43f_c3aae7d0-5f7c-497e-9c93-b7ef12f38be9.JPG",
+"inStock": 1,
+"isVeg": 1,
+"price": 18000,
+"variants": {
+"variantGroups": [
+{
+"groupId": "66152558",
+"name": "Quantity",
+"variations": [
+{
+"name": "Half",
+"default": 1,
+"id": "200212931",
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"name": "Full",
+"price": 12000,
+"id": "200212932",
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+]
+}
+]
+},
+"variantsV2": {},
+"itemAttribute": {
+"vegClassifier": "VEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955121",
+"menuFilterIds": [
+"VEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "18000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641172",
+"name": "Paneer kali mirch",
+"category": "Veg Gravy Corner",
+"description": "Paneer cooked with crushed black pepper and spices in a creamy gravy.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/11/3/df9899e2-6efc-45ee-a2ad-e2d173088337_86196141-06c3-4b8c-996d-4df0ab935396.JPG",
+"inStock": 1,
+"isVeg": 1,
+"price": 20000,
+"variants": {
+"variantGroups": [
+{
+"groupId": "66152566",
+"name": "Quantity",
+"variations": [
+{
+"name": "Half",
+"default": 1,
+"id": "200212947",
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"name": "Full",
+"price": 12000,
+"id": "200212948",
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+]
+}
+]
+},
+"variantsV2": {},
+"addons": [
+{
+"groupId": "257803037",
+"groupName": "Naan",
+"choices": [
+{
+"id": "142017588",
+"name": "Butter naan",
+"price": 4000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017591",
+"name": "Plain naan",
+"price": 3000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+}
+],
+"itemAttribute": {
+"vegClassifier": "VEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955125",
+"menuFilterIds": [
+"VEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "20000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+}
+],
+"subtitleSuffix": {},
+"image": "FOOD_CATALOG/IMAGES/CMS/2026/10/15/e829d3d8-07fd-474c-bb94-fc3e969fc2a5_3efc22ec-f03f-4a56-87f1-ad22f21d8344.JPG",
+"categoryId": "66824685"
+}
+}
+},
+{
+"card": {
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.ItemCategory",
+"title": "Roti Corner",
+"itemCards": [
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641272",
+"name": "Paneer paratha",
+"category": "Roti Corner",
+"description": "Whole wheat flatbread stuffed with spiced grated cottage cheese and cooked on a griddle with ghee or oil.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/11/3/6582d1bd-0a08-4699-aafb-14ab6b5cd868_3bbea073-19d1-4129-9cad-9e2b8112673e.JPG",
+"inStock": 1,
+"isVeg": 1,
+"price": 10000,
+"variants": {},
+"variantsV2": {},
+"itemAttribute": {
+"vegClassifier": "VEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955129",
+"menuFilterIds": [
+"VEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "10000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641270",
+"name": "Aloo paratha",
+"category": "Roti Corner",
+"description": "Whole wheat flatbread stuffed with spiced mashed potato and cooked on a griddle with ghee or oil.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/10/27/fd3d68ba-fd9f-464a-bb5c-11aac1feb73d_17b3171b-8e80-4f22-92dc-3727cd41370c.JPG",
+"inStock": 1,
+"isVeg": 1,
+"price": 9000,
+"variants": {},
+"variantsV2": {},
+"itemAttribute": {
+"vegClassifier": "VEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955033",
+"menuFilterIds": [
+"VEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "9000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641271",
+"name": "Onion paratha",
+"category": "Roti Corner",
+"description": "Whole wheat flatbread stuffed with spiced chopped onion and cooked on a griddle with ghee or oil.",
+"inStock": 1,
+"isVeg": 1,
+"price": 9000,
+"variants": {},
+"variantsV2": {},
+"itemAttribute": {
+"vegClassifier": "VEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955119",
+"menuFilterIds": [
+"VEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "9000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641269",
+"name": "Garlic naan",
+"category": "Roti Corner",
+"description": "Soft, fluffy bread made with refined flour, baked in a clay oven and topped with chopped garlic.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/10/15/30088ed5-a1f8-45e1-b643-3f9fd2d0bcb1_c6b991ff-d945-4e87-bc7c-7d6708514550.JPG",
+"inStock": 1,
+"isVeg": 1,
+"price": 7000,
+"variants": {},
+"variantsV2": {},
+"itemAttribute": {
+"vegClassifier": "VEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955080",
+"menuFilterIds": [
+"VEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "7000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641267",
+"name": "Missi roti",
+"category": "Roti Corner",
+"description": "Flatbread made with whole wheat and gram flour, flavoured with spices and herbs and cooked on a griddle or in a clay oven.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/10/27/ed5b3591-ee41-417b-9840-1efb6de363aa_46da48e8-c30e-44e6-a89f-df1263a52ff2.JPG",
+"inStock": 1,
+"isVeg": 1,
+"price": 6500,
+"variants": {},
+"variantsV2": {},
+"itemAttribute": {
+"vegClassifier": "VEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955109",
+"menuFilterIds": [
+"VEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "6500",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641266",
+"name": "Butter naan",
+"category": "Roti Corner",
+"description": "Soft, fluffy bread made with refined flour, baked in a clay oven and brushed with butter.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/10/15/2f38ce56-cf16-4a39-a148-30b1f728cfba_de736b31-22a8-4ae7-9912-dd9398479629.JPG",
+"inStock": 1,
+"isVeg": 1,
+"price": 5000,
+"variants": {},
+"variantsV2": {},
+"itemAttribute": {
+"vegClassifier": "VEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {
+"rating": "3.1",
+"ratingCount": "3 ratings",
+"ratingCountV2": "3"
+},
+"ratingsPresentationConfig": {
+"bgGradient": {
+"colours": [
+"#D9EFEC",
+"#00FFFFFF"
+],
+"gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+},
+"ratingIconColor": "rating_medium",
+"ratingTextColor": "rating_medium",
+"ratingCountTextColor": "rating_medium",
+"ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+"ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+}
+},
+"parentId": "110955037",
+"menuFilterIds": [
+"VEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "5000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641264",
+"name": "Lachha paratha",
+"category": "Roti Corner",
+"description": "Layered whole wheat flatbread with a flaky, crisp texture, cooked on a griddle with ghee or oil.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/10/27/50d6f8ac-71cf-4dff-9f1d-aa0b55c7353d_dc44943b-2cc9-4867-8a04-76f776be619f.JPG",
+"inStock": 1,
+"isVeg": 1,
+"price": 5000,
+"variants": {},
+"variantsV2": {},
+"itemAttribute": {
+"vegClassifier": "VEG"
+},
+"ribbon": {
+"text": "Bestseller",
+"textColor": "#ffffff",
+"topBackgroundColor": "#d53d4c",
+"bottomBackgroundColor": "#b02331"
+},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"isBestseller": true,
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955098",
+"menuFilterIds": [
+"bestseller",
+"VEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "5000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641268",
+"name": "Pudhina paratha",
+"category": "Roti Corner",
+"description": "Whole wheat layered flatbread flavoured with mint and cooked on a griddle.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/2/6/70ab7d3e-568c-4109-87b9-bb7588799df9_ff3cfe7e-5c0b-4e7a-b0f8-26db691cd0aa.JPG",
+"inStock": 1,
+"isVeg": 1,
+"price": 8500,
+"variants": {},
+"variantsV2": {},
+"itemAttribute": {
+"vegClassifier": "VEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955139",
+"menuFilterIds": [
+"VEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_final_price": "0",
+"swiggy_listing_price": "8500"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641265",
+"name": "Plain naan",
+"category": "Roti Corner",
+"description": "Soft, leavened bread made with refined flour and baked in a clay oven.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/10/27/4f5061ee-64a4-429e-ada9-b17c52bf5cc6_c7abc732-098b-468b-a1d1-0f37a7eb23f3.JPG",
+"inStock": 1,
+"isVeg": 1,
+"price": 4000,
+"variants": {},
+"variantsV2": {},
+"itemAttribute": {
+"vegClassifier": "VEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955137",
+"menuFilterIds": [
+"VEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "4000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641263",
+"name": "Butter roti",
+"category": "Roti Corner",
+"description": "Whole wheat flatbread cooked on a griddle and brushed with butter.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/11/3/11e137ad-e2ae-460c-b7cf-b8a8cad18c24_1f36b885-9b9f-4d52-8d3e-1f01a2ab9af1.JPG",
+"inStock": 1,
+"isVeg": 1,
+"price": 1500,
+"variants": {},
+"variantsV2": {},
+"itemAttribute": {
+"vegClassifier": "VEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {
+"rating": "5.0",
+"ratingCount": "6 ratings",
+"ratingCountV2": "6"
+},
+"ratingsPresentationConfig": {
+"bgGradient": {
+"colours": [
+"#C8F9E5",
+"#00FFFFFF"
+],
+"gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+},
+"ratingIconColor": "rating_very_good",
+"ratingTextColor": "rating_very_good",
+"ratingCountTextColor": "rating_very_good",
+"ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+"ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+}
+},
+"parentId": "110955039",
+"menuFilterIds": [
+"VEG",
+"toprated"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "1500",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641262",
+"name": "Tandoori roti",
+"category": "Roti Corner",
+"description": "Bread made with whole wheat flour, cooked in a clay oven.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/10/15/44184c4a-6398-4437-ba2c-e6eae3aaaad5_0f80613b-5d8a-4b76-8271-34560ee98623.JPG",
+"inStock": 1,
+"isVeg": 1,
+"price": 1300,
+"variants": {},
+"variantsV2": {},
+"itemAttribute": {
+"vegClassifier": "VEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {
+"rating": "3.9",
+"ratingCount": "5 ratings",
+"ratingCountV2": "5"
+},
+"ratingsPresentationConfig": {
+"bgGradient": {
+"colours": [
+"#D9EFEC",
+"#00FFFFFF"
+],
+"gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+},
+"ratingIconColor": "rating_medium",
+"ratingTextColor": "rating_medium",
+"ratingCountTextColor": "rating_medium",
+"ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+"ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+}
+},
+"parentId": "110955153",
+"menuFilterIds": [
+"VEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "1300",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+}
+],
+"subtitleSuffix": {},
+"image": "FOOD_CATALOG/IMAGES/CMS/2026/10/15/44184c4a-6398-4437-ba2c-e6eae3aaaad5_0f80613b-5d8a-4b76-8271-34560ee98623.JPG",
+"categoryId": "66824699"
+}
+}
+},
+{
+"card": {
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.ItemCategory",
+"title": "Non Veg Gravy Corner",
+"itemCards": [
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641273",
+"name": "Handi chicken",
+"category": "Non Veg Gravy Corner",
+"description": "Chicken slow-cooked in a clay pot-style handi with a spiced onion and tomato gravy.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/2/19/5b8e501f-f543-4af2-96ab-2cb8fdbadcdf_bf641261-8452-4c71-ae90-871a04ef0f5c.JPG",
+"inStock": 1,
+"price": 50000,
+"variants": {},
+"variantsV2": {},
+"itemAttribute": {
+"vegClassifier": "NONVEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955084",
+"menuFilterIds": [
+"NONVEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "50000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641274",
+"name": "Butter chicken",
+"category": "Non Veg Gravy Corner",
+"description": "Chicken cooked in a creamy tomato and butter gravy with mild spices, a classic North Indian preparation.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/11/3/607ea97c-e78b-4ea3-ac09-159c5d46bf1b_de5cb90c-f16a-4afe-b33f-9cc1acf6276f.JPG",
+"inStock": 1,
+"price": 35000,
+"variants": {
+"variantGroups": [
+{
+"groupId": "66152589",
+"name": "Quantity",
+"variations": [
+{
+"name": "Half",
+"default": 1,
+"id": "200212993",
+"inStock": 1,
+"isEnabled": 1
+},
+{
+"name": "Full",
+"price": 30000,
+"id": "200212994",
+"inStock": 1,
+"isEnabled": 1
+}
+]
+}
+]
+},
+"variantsV2": {},
+"itemAttribute": {
+"vegClassifier": "NONVEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955036",
+"menuFilterIds": [
+"NONVEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "35000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641282",
+"name": "Chicken curry",
+"category": "Non Veg Gravy Corner",
+"description": "Chicken pieces cooked in a spiced onion and tomato gravy with ginger, garlic and Indian spices.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/10/27/8f29e36d-7a56-4e4a-bc5a-37556ad2d905_497ac1b2-6270-491d-9e0b-ef76e7e0d8e8.JPG",
+"inStock": 1,
+"price": 42500,
+"variants": {
+"variantGroups": [
+{
+"groupId": "66152597",
+"name": "Quantity",
+"variations": [
+{
+"name": "Half",
+"default": 1,
+"id": "200213009",
+"inStock": 1,
+"isEnabled": 1
+},
+{
+"name": "Full",
+"price": 30000,
+"id": "200213010",
+"inStock": 1,
+"isEnabled": 1
+}
+]
+}
+]
+},
+"variantsV2": {},
+"addons": [
+{
+"groupId": "257803112",
+"groupName": "Naan",
+"choices": [
+{
+"id": "142017588",
+"name": "Butter naan",
+"price": 4000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017591",
+"name": "Plain naan",
+"price": 3000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+}
+],
+"itemAttribute": {
+"vegClassifier": "NONVEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955046",
+"menuFilterIds": [
+"NONVEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "42500",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641279",
+"name": "Khada masala chicken",
+"category": "Non Veg Gravy Corner",
+"inStock": 1,
+"price": 35000,
+"variants": {
+"variantGroups": [
+{
+"groupId": "66152594",
+"name": "Quantity",
+"variations": [
+{
+"name": "Half",
+"default": 1,
+"id": "200213003",
+"inStock": 1,
+"isEnabled": 1
+},
+{
+"name": "Full",
+"price": 30000,
+"id": "200213004",
+"inStock": 1,
+"isEnabled": 1
+}
+]
+}
+]
+},
+"variantsV2": {},
+"addons": [
+{
+"groupId": "257803109",
+"groupName": "Naan",
+"choices": [
+{
+"id": "142017588",
+"name": "Butter naan",
+"price": 4000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017591",
+"name": "Plain naan",
+"price": 3000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+}
+],
+"itemAttribute": {
+"vegClassifier": "NONVEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955096",
+"menuFilterIds": [
+"NONVEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "35000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641285",
+"name": "Chicken do pyaja",
+"category": "Non Veg Gravy Corner",
+"description": "Chicken cooked with a generous amount of onions in a spiced gravy.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/1/22/70384067-9b69-4f67-a38c-2a85b9697a3c_cdda89a8-5b4a-4df7-b6a7-500341e8dd45.JPG",
+"inStock": 1,
+"price": 35000,
+"variants": {
+"variantGroups": [
+{
+"groupId": "66152600",
+"name": "Quantity",
+"variations": [
+{
+"name": "Half",
+"default": 1,
+"id": "200213015",
+"inStock": 1,
+"isEnabled": 1
+},
+{
+"name": "Full",
+"price": 30000,
+"id": "200213016",
+"inStock": 1,
+"isEnabled": 1
+}
+]
+}
+]
+},
+"variantsV2": {},
+"addons": [
+{
+"groupId": "257802884",
+"groupName": "Naan",
+"choices": [
+{
+"id": "142017588",
+"name": "Butter naan",
+"price": 4000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017591",
+"name": "Plain naan",
+"price": 3000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+}
+],
+"itemAttribute": {
+"vegClassifier": "NONVEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955047",
+"menuFilterIds": [
+"NONVEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "35000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641286",
+"name": "Egg cury 4 or 2 peace",
+"category": "Non Veg Gravy Corner",
+"inStock": 1,
+"price": 12000,
+"variants": {
+"variantGroups": [
+{
+"groupId": "66152601",
+"name": "Quantity",
+"variations": [
+{
+"name": "Half",
+"default": 1,
+"id": "200213017",
+"inStock": 1,
+"isEnabled": 1
+},
+{
+"name": "Full",
+"price": 13000,
+"id": "200213018",
+"inStock": 1,
+"isEnabled": 1
+}
+]
+}
+]
+},
+"variantsV2": {},
+"addons": [
+{
+"groupId": "257803200",
+"groupName": "Naan",
+"choices": [
+{
+"id": "142017588",
+"name": "Butter naan",
+"price": 4000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017591",
+"name": "Plain naan",
+"price": 3000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+}
+],
+"itemAttribute": {
+"vegClassifier": "NONVEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955079",
+"menuFilterIds": [
+"NONVEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "12000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641275",
+"name": "Kadai chicken",
+"category": "Non Veg Gravy Corner",
+"description": "Chicken cooked with onion, capsicum and tomato in a robust gravy of freshly ground coriander and red chilli.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/10/15/aa6fec7b-45dc-4f79-ae7c-1ead4df95c81_efe9db9d-be6e-4710-989b-141de9625ab6.JPG",
+"inStock": 1,
+"price": 42000,
+"variants": {
+"variantGroups": [
+{
+"groupId": "66152590",
+"name": "Quantity",
+"variations": [
+{
+"name": "Half",
+"default": 1,
+"id": "200212995",
+"inStock": 1,
+"isEnabled": 1
+},
+{
+"name": "Full",
+"price": 60000,
+"id": "200212996",
+"inStock": 1,
+"isEnabled": 1
+}
+]
+}
+]
+},
+"variantsV2": {},
+"itemAttribute": {
+"vegClassifier": "NONVEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955093",
+"menuFilterIds": [
+"NONVEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_final_price": "0",
+"swiggy_listing_price": "42000"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641276",
+"name": "Chicken tikka masala",
+"category": "Non Veg Gravy Corner",
+"description": "Grilled chicken tikka simmered in a spiced tomato and onion gravy.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/10/15/616a1273-edda-435a-a339-bbdda7d4e24e_9d29e419-9ec1-4041-8736-66025aaabf50.JPG",
+"inStock": 1,
+"price": 35000,
+"variants": {
+"variantGroups": [
+{
+"groupId": "66152591",
+"name": "Quantity",
+"variations": [
+{
+"name": "Half",
+"default": 1,
+"id": "200212997",
+"inStock": 1,
+"isEnabled": 1
+},
+{
+"name": "Full",
+"price": 30000,
+"id": "200212998",
+"inStock": 1,
+"isEnabled": 1
+}
+]
+}
+]
+},
+"variantsV2": {},
+"addons": [
+{
+"groupId": "257802985",
+"groupName": "Naan",
+"choices": [
+{
+"id": "142017588",
+"name": "Butter naan",
+"price": 4000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017591",
+"name": "Plain naan",
+"price": 3000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+}
+],
+"itemAttribute": {
+"vegClassifier": "NONVEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955066",
+"menuFilterIds": [
+"NONVEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "35000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641277",
+"name": "Kali mirch chicken",
+"category": "Non Veg Gravy Corner",
+"description": "Chicken cooked with crushed black pepper and spices, with a peppery, savoury flavour.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/10/15/82c7dab2-12d4-4727-a13f-4d999b3aa669_8d8914e5-23dc-4677-8557-15482ae51432.JPG",
+"inStock": 1,
+"price": 37000,
+"variants": {
+"variantGroups": [
+{
+"groupId": "66152592",
+"name": "Quantity",
+"variations": [
+{
+"name": "Half",
+"default": 1,
+"id": "200212999",
+"inStock": 1,
+"isEnabled": 1
+},
+{
+"name": "Full",
+"price": 28000,
+"id": "200213000",
+"inStock": 1,
+"isEnabled": 1
+}
+]
+}
+]
+},
+"variantsV2": {},
+"addons": [
+{
+"groupId": "257802877",
+"groupName": "Naan",
+"choices": [
+{
+"id": "142017588",
+"name": "Butter naan",
+"price": 4000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017591",
+"name": "Plain naan",
+"price": 3000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+}
+],
+"itemAttribute": {
+"vegClassifier": "NONVEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955095",
+"menuFilterIds": [
+"NONVEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "37000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641278",
+"name": "Muradabadi chicken",
+"category": "Non Veg Gravy Corner",
+"inStock": 1,
+"price": 35000,
+"variants": {
+"variantGroups": [
+{
+"groupId": "66152593",
+"name": "Quantity",
+"variations": [
+{
+"name": "Half",
+"default": 1,
+"id": "200213001",
+"inStock": 1,
+"isEnabled": 1
+},
+{
+"name": "Full",
+"price": 30000,
+"id": "200213002",
+"inStock": 1,
+"isEnabled": 1
+}
+]
+}
+]
+},
+"variantsV2": {},
+"addons": [
+{
+"groupId": "257802990",
+"groupName": "Naan",
+"choices": [
+{
+"id": "142017588",
+"name": "Butter naan",
+"price": 4000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017591",
+"name": "Plain naan",
+"price": 3000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+}
+],
+"itemAttribute": {
+"vegClassifier": "NONVEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955112",
+"menuFilterIds": [
+"NONVEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "35000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641280",
+"name": "Chicken korma",
+"category": "Non Veg Gravy Corner",
+"description": "Hearty, creamy, korma-style preparation of chicken in a gravy of yoghurt, nuts and aromatic spices.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/10/15/b6f74928-8cee-4541-9307-9da603ad2f3a_2819777f-3f34-4032-a1b8-28e8ce075df4.JPG",
+"inStock": 1,
+"price": 35000,
+"variants": {
+"variantGroups": [
+{
+"groupId": "66152595",
+"name": "Quantity",
+"variations": [
+{
+"name": "Half",
+"default": 1,
+"id": "200213005",
+"inStock": 1,
+"isEnabled": 1
+},
+{
+"name": "Full",
+"price": 30000,
+"id": "200213006",
+"inStock": 1,
+"isEnabled": 1
+}
+]
+}
+]
+},
+"variantsV2": {},
+"addons": [
+{
+"groupId": "257802997",
+"groupName": "Naan",
+"choices": [
+{
+"id": "142017588",
+"name": "Butter naan",
+"price": 4000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017591",
+"name": "Plain naan",
+"price": 3000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+}
+],
+"itemAttribute": {
+"vegClassifier": "NONVEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955051",
+"menuFilterIds": [
+"NONVEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_final_price": "0",
+"swiggy_listing_price": "35000"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641281",
+"name": "Lemon chicken",
+"category": "Non Veg Gravy Corner",
+"description": "Chicken pieces fried and tossed in a tangy lemon sauce with light Indo-Chinese seasoning.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/11/3/1d9b2f10-3b84-49d0-acd5-5c187a4a6932_768fbc87-a6f0-4504-ae22-248039d6d3ce.JPG",
+"inStock": 1,
+"price": 35000,
+"variants": {
+"variantGroups": [
+{
+"groupId": "66152596",
+"name": "Quantity",
+"variations": [
+{
+"name": "Half",
+"default": 1,
+"id": "200213007",
+"inStock": 1,
+"isEnabled": 1
+},
+{
+"name": "Full",
+"price": 30000,
+"id": "200213008",
+"inStock": 1,
+"isEnabled": 1
+}
+]
+}
+]
+},
+"variantsV2": {},
+"itemAttribute": {
+"vegClassifier": "NONVEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955100",
+"menuFilterIds": [
+"NONVEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_final_price": "0",
+"swiggy_listing_price": "35000"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641284",
+"name": "Chicken lababdar",
+"category": "Non Veg Gravy Corner",
+"description": "Chicken in a rich, creamy tomato and onion gravy with butter and aromatic spices.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/10/15/1af84339-d458-4167-9d7d-99dec93a4574_461f1f93-4b99-40d6-8c10-762cd20b02ab.JPG",
+"inStock": 1,
+"price": 36000,
+"variants": {
+"variantGroups": [
+{
+"groupId": "66152599",
+"name": "Quantity",
+"variations": [
+{
+"name": "Half",
+"default": 1,
+"id": "200213013",
+"inStock": 1,
+"isEnabled": 1
+},
+{
+"name": "Full",
+"price": 29000,
+"id": "200213014",
+"inStock": 1,
+"isEnabled": 1
+}
+]
+}
+]
+},
+"variantsV2": {},
+"addons": [
+{
+"groupId": "257803336",
+"groupName": "Naan",
+"choices": [
+{
+"id": "142017588",
+"name": "Butter naan",
+"price": 4000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017591",
+"name": "Plain naan",
+"price": 3000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+}
+],
+"itemAttribute": {
+"vegClassifier": "NONVEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955053",
+"menuFilterIds": [
+"NONVEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "36000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641283",
+"name": "Chicken changegi",
+"category": "Non Veg Gravy Corner",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/10/15/4b2a490c-6b39-4f8a-966a-4918da824399_86dbc1fd-f785-4716-8ba0-7b7d15eff2e2.JPG",
+"inStock": 1,
+"price": 36000,
+"variants": {
+"variantGroups": [
+{
+"groupId": "66152598",
+"name": "Quantity",
+"variations": [
+{
+"name": "Half",
+"default": 1,
+"id": "200213011",
+"inStock": 1,
+"isEnabled": 1
+},
+{
+"name": "Full",
+"price": 29000,
+"id": "200213012",
+"inStock": 1,
+"isEnabled": 1
+}
+]
+}
+]
+},
+"variantsV2": {},
+"addons": [
+{
+"groupId": "257802937",
+"groupName": "Naan",
+"choices": [
+{
+"id": "142017588",
+"name": "Butter naan",
+"price": 4000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017591",
+"name": "Plain naan",
+"price": 3000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+}
+],
+"itemAttribute": {
+"vegClassifier": "NONVEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955043",
+"menuFilterIds": [
+"NONVEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "36000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+}
+],
+"subtitleSuffix": {},
+"image": "FOOD_CATALOG/IMAGES/CMS/2026/2/19/5b8e501f-f543-4af2-96ab-2cb8fdbadcdf_bf641261-8452-4c71-ae90-871a04ef0f5c.JPG",
+"categoryId": "66824701"
+}
+}
+},
+{
+"card": {
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.ItemCategory",
+"title": "Non Vegetarian",
+"itemCards": [
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641193",
+"name": "Tandoori chicken",
+"category": "Non Vegetarian",
+"description": "Chicken marinated in yoghurt and spices, then roasted in a clay oven until smoky and charred at the edges.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/10/9/ff0beec8-bc93-442f-be46-63b0082f6822_eca87097-376a-4329-a36a-ed86436959fb.JPG",
+"inStock": 1,
+"price": 30000,
+"variants": {
+"variantGroups": [
+{
+"groupId": "66152569",
+"name": "Quantity",
+"variations": [
+{
+"name": "Half",
+"default": 1,
+"id": "200212953",
+"inStock": 1,
+"isEnabled": 1
+},
+{
+"name": "Full",
+"price": 20000,
+"id": "200212954",
+"inStock": 1,
+"isEnabled": 1
+}
+]
+}
+]
+},
+"variantsV2": {},
+"itemAttribute": {
+"vegClassifier": "NONVEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955150",
+"menuFilterIds": [
+"NONVEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_final_price": "0",
+"swiggy_listing_price": "30000"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641203",
+"name": "Afgani chicken",
+"category": "Non Vegetarian",
+"description": "Chicken marinated in cream, cheese and mild spices and cooked in a clay oven, with a rich, creamy flavour.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/10/15/1c809bb6-1b69-4cc6-8fd5-68b77fe14f5c_582df524-4530-4474-a282-1e7a43b0b1ca.JPG",
+"inStock": 1,
+"price": 30000,
+"variants": {
+"variantGroups": [
+{
+"groupId": "66152576",
+"name": "Quantity",
+"variations": [
+{
+"name": "Half",
+"default": 1,
+"id": "200212967",
+"inStock": 1,
+"isEnabled": 1
+},
+{
+"name": "Full",
+"price": 25000,
+"id": "200212968",
+"inStock": 1,
+"isEnabled": 1
+}
+]
+}
+]
+},
+"variantsV2": {},
+"itemAttribute": {
+"vegClassifier": "NONVEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955030",
+"menuFilterIds": [
+"NONVEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "30000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641202",
+"name": "Chicken seekh kabab",
+"category": "Non Vegetarian",
+"description": "Minced chicken mixed with spices, skewered and grilled in a clay oven.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/10/15/5c13dba5-3df0-46cb-a0ab-b06c8321bda3_4ccf4951-7108-4908-91dd-35136ca93734.JPG",
+"inStock": 1,
+"price": 18000,
+"variants": {
+"variantGroups": [
+{
+"groupId": "66152575",
+"name": "Quantity",
+"variations": [
+{
+"name": "Half",
+"default": 1,
+"id": "200212965",
+"inStock": 1,
+"isEnabled": 1
+},
+{
+"name": "Full",
+"price": 7000,
+"id": "200212966",
+"inStock": 1,
+"isEnabled": 1
+}
+]
+}
+]
+},
+"variantsV2": {},
+"addons": [
+{
+"groupId": "257802486",
+"groupName": "Salad",
+"choices": [
+{
+"id": "142017573",
+"name": "Green salad",
+"price": 8000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+}
+],
+"itemAttribute": {
+"vegClassifier": "NONVEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955062",
+"menuFilterIds": [
+"NONVEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "18000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641195",
+"name": "Chicken haryali tikka",
+"category": "Non Vegetarian",
+"description": "Chicken marinated in mint, coriander and green chilli paste and cooked in a clay oven.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/2/19/504a3e4d-668b-439f-a2a0-5bedf97276ee_69d9f4a7-0a69-4ad8-ae91-ec53b0a3b9ad.JPG",
+"inStock": 1,
+"price": 25000,
+"variants": {
+"variantGroups": [
+{
+"groupId": "66152571",
+"name": "Quantity",
+"variations": [
+{
+"name": "Half",
+"default": 1,
+"id": "200212957",
+"inStock": 1,
+"isEnabled": 1
+},
+{
+"name": "Full",
+"price": 20000,
+"id": "200212958",
+"inStock": 1,
+"isEnabled": 1
+}
+]
+}
+]
+},
+"variantsV2": {},
+"addons": [
+{
+"groupId": "257802654",
+"groupName": "Roti",
+"choices": [
+{
+"id": "142017575",
+"name": "Missi roti",
+"price": 5000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017583",
+"name": "Butter roti",
+"price": 1500,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017587",
+"name": "Tandoori roti",
+"price": 1300,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+},
+{
+"groupId": "257802650",
+"groupName": "Naan",
+"choices": [
+{
+"id": "142017588",
+"name": "Butter naan",
+"price": 4000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017591",
+"name": "Plain naan",
+"price": 3000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+}
+],
+"itemAttribute": {
+"vegClassifier": "NONVEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955050",
+"menuFilterIds": [
+"NONVEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "25000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641194",
+"name": "Chicken tikka",
+"category": "Non Vegetarian",
+"description": "Boneless chicken marinated in spiced yoghurt and grilled in a clay oven.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/10/9/5c4f14eb-d855-4e8b-8d8d-50a19efa916c_27b8ad1c-7464-4fa0-8b4d-6980958aa922.JPG",
+"inStock": 1,
+"price": 25000,
+"variants": {
+"variantGroups": [
+{
+"groupId": "66152570",
+"name": "Quantity",
+"variations": [
+{
+"name": "Half",
+"default": 1,
+"id": "200212955",
+"inStock": 1,
+"isEnabled": 1
+},
+{
+"name": "Full",
+"price": 20000,
+"id": "200212956",
+"inStock": 1,
+"isEnabled": 1
+}
+]
+}
+]
+},
+"variantsV2": {},
+"addons": [
+{
+"groupId": "257802727",
+"groupName": "Roti",
+"choices": [
+{
+"id": "142017575",
+"name": "Missi roti",
+"price": 5000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017583",
+"name": "Butter roti",
+"price": 1500,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017587",
+"name": "Tandoori roti",
+"price": 1300,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+},
+{
+"groupId": "257802722",
+"groupName": "Naan",
+"choices": [
+{
+"id": "142017588",
+"name": "Butter naan",
+"price": 4000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017591",
+"name": "Plain naan",
+"price": 3000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+}
+],
+"itemAttribute": {
+"vegClassifier": "NONVEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955065",
+"menuFilterIds": [
+"NONVEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "25000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641196",
+"name": "Chicken achari tikka",
+"category": "Non Vegetarian",
+"description": "Boneless chicken marinated in a tangy pickle-style spice blend of fennel, mustard and nigella seeds, then grilled in a clay oven.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/10/15/c196a9fa-d72d-40e7-ae29-ac8b49887aeb_120edfa8-fe39-4cf4-9a70-ec41a10309a0.JPG",
+"inStock": 1,
+"price": 25000,
+"variants": {
+"variantGroups": [
+{
+"groupId": "66152572",
+"name": "Quantity",
+"variations": [
+{
+"name": "Half",
+"default": 1,
+"id": "200212959",
+"inStock": 1,
+"isEnabled": 1
+},
+{
+"name": "Full",
+"price": 20000,
+"id": "200212960",
+"inStock": 1,
+"isEnabled": 1
+}
+]
+}
+]
+},
+"variantsV2": {},
+"addons": [
+{
+"groupId": "257802663",
+"groupName": "Roti",
+"choices": [
+{
+"id": "142017575",
+"name": "Missi roti",
+"price": 5000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017583",
+"name": "Butter roti",
+"price": 1500,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017587",
+"name": "Tandoori roti",
+"price": 1300,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+},
+{
+"groupId": "257802658",
+"groupName": "Naan",
+"choices": [
+{
+"id": "142017588",
+"name": "Butter naan",
+"price": 4000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017591",
+"name": "Plain naan",
+"price": 3000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+}
+],
+"itemAttribute": {
+"vegClassifier": "NONVEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955040",
+"menuFilterIds": [
+"NONVEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "25000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641198",
+"name": "Chicken malai tikka",
+"category": "Non Vegetarian",
+"description": "Boneless chicken marinated in cream, cheese and mild spices, then grilled in a clay oven.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/10/15/1f53fee8-40d4-4b89-9baa-3aaaafc70ab5_21ec2ffd-f6da-49b7-b690-78521bcf95d4.JPG",
+"inStock": 1,
+"price": 35000,
+"variants": {
+"variantGroups": [
+{
+"groupId": "66152573",
+"name": "Quantity",
+"variations": [
+{
+"name": "Half",
+"default": 1,
+"id": "200212961",
+"inStock": 1,
+"isEnabled": 1
+},
+{
+"name": "Full",
+"price": 20000,
+"id": "200212962",
+"inStock": 1,
+"isEnabled": 1
+}
+]
+}
+]
+},
+"variantsV2": {},
+"addons": [
+{
+"groupId": "257802733",
+"groupName": "Naan",
+"choices": [
+{
+"id": "142017588",
+"name": "Butter naan",
+"price": 4000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017591",
+"name": "Plain naan",
+"price": 3000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+},
+{
+"groupId": "257802738",
+"groupName": "Roti",
+"choices": [
+{
+"id": "142017575",
+"name": "Missi roti",
+"price": 5000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017583",
+"name": "Butter roti",
+"price": 1500,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017587",
+"name": "Tandoori roti",
+"price": 1300,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+}
+],
+"itemAttribute": {
+"vegClassifier": "NONVEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955055",
+"menuFilterIds": [
+"NONVEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "35000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641199",
+"name": "Lehsuni chicken tikka",
+"category": "Non Vegetarian",
+"description": "Chicken marinated in garlic, yoghurt and spices, cooked in a clay oven.",
+"inStock": 1,
+"price": 35000,
+"variants": {
+"variantGroups": [
+{
+"groupId": "66152574",
+"name": "Quantity",
+"variations": [
+{
+"name": "Half",
+"default": 1,
+"id": "200212963",
+"inStock": 1,
+"isEnabled": 1
+},
+{
+"name": "Full",
+"price": 20000,
+"id": "200212964",
+"inStock": 1,
+"isEnabled": 1
+}
+]
+}
+]
+},
+"variantsV2": {},
+"addons": [
+{
+"groupId": "257802666",
+"groupName": "Naan",
+"choices": [
+{
+"id": "142017588",
+"name": "Butter naan",
+"price": 4000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017591",
+"name": "Plain naan",
+"price": 3000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+},
+{
+"groupId": "257802669",
+"groupName": "Roti",
+"choices": [
+{
+"id": "142017575",
+"name": "Missi roti",
+"price": 5000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017583",
+"name": "Butter roti",
+"price": 1500,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017587",
+"name": "Tandoori roti",
+"price": 1300,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+}
+],
+"itemAttribute": {
+"vegClassifier": "NONVEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955099",
+"menuFilterIds": [
+"NONVEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_final_price": "0",
+"swiggy_listing_price": "35000"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+}
+],
+"subtitleSuffix": {},
+"image": "FOOD_CATALOG/IMAGES/CMS/2026/10/9/ff0beec8-bc93-442f-be46-63b0082f6822_eca87097-376a-4329-a36a-ed86436959fb.JPG",
+"categoryId": "66824689"
+}
+}
+},
+{
+"card": {
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.ItemCategory",
+"title": "Special Chaap Corner",
+"itemCards": [
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641144",
+"name": "Tandoori malai chaap",
+"category": "Special Chaap Corner",
+"description": "Soya chaap marinated in cream, cheese and mild spices and roasted in a clay oven.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/1/27/1710aa05-667b-47f2-b62b-e2707eee03b0_42327d69-b205-4aa5-9070-615b7e92cffd.JPG",
+"inStock": 1,
+"isVeg": 1,
+"price": 15000,
+"variants": {
+"variantGroups": [
+{
+"groupId": "66152550",
+"name": "Quantity",
+"variations": [
+{
+"name": "Half",
+"default": 1,
+"id": "200212915",
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"name": "Full",
+"price": 11000,
+"id": "200212916",
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+]
+}
+]
+},
+"variantsV2": {},
+"addons": [
+{
+"groupId": "257802643",
+"groupName": "Roti",
+"choices": [
+{
+"id": "142017575",
+"name": "Missi roti",
+"price": 5000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017583",
+"name": "Butter roti",
+"price": 1500,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017587",
+"name": "Tandoori roti",
+"price": 1300,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+},
+{
+"groupId": "257802641",
+"groupName": "Paratha",
+"choices": [
+{
+"id": "142017584",
+"name": "Lachha paratha",
+"price": 4000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+}
+],
+"itemAttribute": {
+"vegClassifier": "VEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {
+"rating": "2.9",
+"ratingCount": "14 ratings",
+"ratingCountV2": "14"
+},
+"ratingsPresentationConfig": {
+"bgGradient": {
+"colours": [
+"#FFF0CD",
+"#00FFFFFF"
+],
+"gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+},
+"ratingIconColor": "rating_low",
+"ratingTextColor": "rating_low",
+"ratingCountTextColor": "rating_low",
+"ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+"ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+}
+},
+"parentId": "110955151",
+"menuFilterIds": [
+"VEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "15000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641146",
+"name": "Tandoori b special chaap",
+"category": "Special Chaap Corner",
+"inStock": 1,
+"isVeg": 1,
+"price": 15000,
+"variants": {
+"variantGroups": [
+{
+"groupId": "66152552",
+"name": "Quantity",
+"variations": [
+{
+"name": "Half",
+"default": 1,
+"id": "200212919",
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"name": "Full",
+"price": 11000,
+"id": "200212920",
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+]
+}
+]
+},
+"variantsV2": {},
+"addons": [
+{
+"groupId": "257802587",
+"groupName": "Roti",
+"choices": [
+{
+"id": "142017575",
+"name": "Missi roti",
+"price": 5000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017583",
+"name": "Butter roti",
+"price": 1500,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017587",
+"name": "Tandoori roti",
+"price": 1300,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+},
+{
+"groupId": "257802582",
+"groupName": "Paratha",
+"choices": [
+{
+"id": "142017584",
+"name": "Lachha paratha",
+"price": 4000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+}
+],
+"itemAttribute": {
+"vegClassifier": "VEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"imageBadges": [
+{
+"imageId": "merch_bau/High%20Protein%201_1.png"
+}
+],
+"parentId": "110955149",
+"menuFilterIds": [
+"EATRIGHT",
+"VEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "15000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641145",
+"name": "Tandoor achari chaap",
+"category": "Special Chaap Corner",
+"inStock": 1,
+"isVeg": 1,
+"price": 15000,
+"variants": {
+"variantGroups": [
+{
+"groupId": "66152551",
+"name": "Quantity",
+"variations": [
+{
+"name": "Half",
+"default": 1,
+"id": "200212917",
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"name": "Full",
+"price": 11000,
+"id": "200212918",
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+]
+}
+]
+},
+"variantsV2": {},
+"addons": [
+{
+"groupId": "257802571",
+"groupName": "Paratha",
+"choices": [
+{
+"id": "142017584",
+"name": "Lachha paratha",
+"price": 4000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+},
+{
+"groupId": "257802575",
+"groupName": "Roti",
+"choices": [
+{
+"id": "142017575",
+"name": "Missi roti",
+"price": 5000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017583",
+"name": "Butter roti",
+"price": 1500,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017587",
+"name": "Tandoori roti",
+"price": 1300,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+}
+],
+"itemAttribute": {
+"vegClassifier": "VEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955148",
+"menuFilterIds": [
+"VEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "15000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641143",
+"name": "Tandoori masala chaap",
+"category": "Special Chaap Corner",
+"description": "Soya chaap marinated in spiced yogurt and roasted in a clay oven, finished with masala.",
+"inStock": 1,
+"isVeg": 1,
+"price": 15000,
+"variants": {
+"variantGroups": [
+{
+"groupId": "66152549",
+"name": "Quantity",
+"variations": [
+{
+"name": "Half",
+"default": 1,
+"id": "200212913",
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"name": "Full",
+"price": 11000,
+"id": "200212914",
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+]
+}
+]
+},
+"variantsV2": {},
+"addons": [
+{
+"groupId": "257802716",
+"groupName": "Roti",
+"choices": [
+{
+"id": "142017575",
+"name": "Missi roti",
+"price": 5000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017583",
+"name": "Butter roti",
+"price": 1500,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017587",
+"name": "Tandoori roti",
+"price": 1300,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+},
+{
+"groupId": "257802715",
+"groupName": "Paratha",
+"choices": [
+{
+"id": "142017584",
+"name": "Lachha paratha",
+"price": 4000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+}
+],
+"itemAttribute": {
+"vegClassifier": "VEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955152",
+"menuFilterIds": [
+"VEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "15000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+}
+],
+"subtitleSuffix": {},
+"image": "FOOD_CATALOG/IMAGES/CMS/2026/1/27/1710aa05-667b-47f2-b62b-e2707eee03b0_42327d69-b205-4aa5-9070-615b7e92cffd.JPG",
+"categoryId": "66824681"
+}
+}
+},
+{
+"card": {
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.ItemCategory",
+"title": "Momos",
+"itemCards": [
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641216",
+"name": "Paneer steam momos",
+"category": "Momos",
+"description": "Dumplings filled with spiced cottage cheese and steamed until soft.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/11/3/5df8315c-0cb4-4409-ba6a-90ef4b3436ff_0b7cf606-a4f7-4a06-bf64-ab6f60587583.JPG",
+"inStock": 1,
+"isVeg": 1,
+"price": 10000,
+"variants": {},
+"variantsV2": {},
+"itemAttribute": {
+"vegClassifier": "VEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {
+"rating": "4.1",
+"ratingCount": "4 ratings",
+"ratingCountV2": "4"
+},
+"ratingsPresentationConfig": {
+"bgGradient": {
+"colours": [
+"#C8F9E5",
+"#00FFFFFF"
+],
+"gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+},
+"ratingIconColor": "rating_very_good",
+"ratingTextColor": "rating_very_good",
+"ratingCountTextColor": "rating_very_good",
+"ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+"ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+}
+},
+"parentId": "110955132",
+"menuFilterIds": [
+"VEG",
+"toprated"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "10000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641219",
+"name": "Paneer kurkure momos",
+"category": "Momos",
+"description": "Dumplings filled with spiced cottage cheese, coated in a crunchy crumb and deep-fried.",
+"inStock": 1,
+"isVeg": 1,
+"price": 20000,
+"variants": {},
+"variantsV2": {},
+"itemAttribute": {
+"vegClassifier": "VEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955126",
+"menuFilterIds": [
+"VEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "20000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641218",
+"name": "Paneer fried momos",
+"category": "Momos",
+"description": "Dumplings filled with spiced cottage cheese and deep-fried until crisp.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/10/15/948e7519-ae1c-4b39-b559-e674f621df11_aeba10d7-5a61-4d5f-af7a-68b5a22ce6be.JPG",
+"inStock": 1,
+"isVeg": 1,
+"price": 14000,
+"variants": {},
+"variantsV2": {},
+"itemAttribute": {
+"vegClassifier": "VEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955124",
+"menuFilterIds": [
+"VEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "14000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+}
+],
+"subtitleSuffix": {},
+"image": "FOOD_CATALOG/IMAGES/CMS/2026/11/3/5df8315c-0cb4-4409-ba6a-90ef4b3436ff_0b7cf606-a4f7-4a06-bf64-ab6f60587583.JPG",
+"categoryId": "66824692"
+}
+}
+},
+{
+"card": {
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.ItemCategory",
+"title": "Non Veg Chinese Platte",
+"itemCards": [
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641255",
+"name": "Chilli chicken dry",
+"category": "Non Veg Chinese Platte",
+"description": "Fried chicken pieces tossed with onion and capsicum in a spicy Indo-Chinese soy and chilli sauce, served dry.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/11/3/1e7ddbed-9b6f-4d1b-a409-f6438cf503e7_f45181c4-6ffa-4490-bd9b-01c26a196f8c.JPG",
+"inStock": 1,
+"price": 20000,
+"variants": {
+"variantGroups": [
+{
+"groupId": "66152581",
+"name": "Quantity",
+"variations": [
+{
+"name": "Half",
+"default": 1,
+"id": "200212977",
+"inStock": 1,
+"isEnabled": 1
+},
+{
+"name": "Full",
+"price": 20000,
+"id": "200212978",
+"inStock": 1,
+"isEnabled": 1
+}
+]
+}
+]
+},
+"variantsV2": {},
+"itemAttribute": {
+"vegClassifier": "NONVEG"
+},
+"ribbon": {
+"text": "Bestseller",
+"textColor": "#ffffff",
+"topBackgroundColor": "#d53d4c",
+"bottomBackgroundColor": "#b02331"
+},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"isBestseller": true,
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955068",
+"menuFilterIds": [
+"bestseller",
+"NONVEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "20000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641256",
+"name": "Chilli chicken gravy",
+"category": "Non Veg Chinese Platte",
+"description": "Fried chicken pieces tossed with onion and capsicum in a spicy soy and chilli sauce, served with gravy in Indo-Chinese style.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/10/15/0cc94cd0-06cd-42e9-8481-5e77159fe95f_9af62bc7-1ca5-450f-8be8-9d044a531742.JPG",
+"inStock": 1,
+"price": 22000,
+"variants": {
+"variantGroups": [
+{
+"groupId": "66152582",
+"name": "Quantity",
+"variations": [
+{
+"name": "Half",
+"default": 1,
+"id": "200212979",
+"inStock": 1,
+"isEnabled": 1
+},
+{
+"name": "Full",
+"price": 21000,
+"id": "200212980",
+"inStock": 1,
+"isEnabled": 1
+}
+]
+}
+]
+},
+"variantsV2": {},
+"addons": [
+{
+"groupId": "257802932",
+"groupName": "Naan",
+"choices": [
+{
+"id": "142017588",
+"name": "Butter naan",
+"price": 4000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017591",
+"name": "Plain naan",
+"price": 3000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+}
+],
+"itemAttribute": {
+"vegClassifier": "NONVEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955069",
+"menuFilterIds": [
+"NONVEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "22000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641261",
+"name": "Chicken lollipop",
+"category": "Non Veg Chinese Platte",
+"description": "Chicken winglets shaped like a drumstick, marinated, battered and deep-fried until crisp.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/11/3/f50cc47a-875b-4f37-ad3d-b619fb91f2a9_4d12b71c-d0ae-4e76-8a49-e144f679ddd2.JPG",
+"inStock": 1,
+"price": 22000,
+"variants": {
+"variantGroups": [
+{
+"groupId": "66152587",
+"name": "Quantity",
+"variations": [
+{
+"name": "Half",
+"default": 1,
+"id": "200212989",
+"inStock": 1,
+"isEnabled": 1
+},
+{
+"name": "Full",
+"price": 18000,
+"id": "200212990",
+"inStock": 1,
+"isEnabled": 1
+}
+]
+}
+]
+},
+"variantsV2": {},
+"addons": [
+{
+"groupId": "257802823",
+"groupName": "Noodles",
+"choices": [
+{
+"id": "142017579",
+"name": "Chicken hakka noodles",
+"price": 19000,
+"inStock": 1,
+"isEnabled": 1
+},
+{
+"id": "142017582",
+"name": "Chicken schezwain noodles",
+"price": 19000,
+"inStock": 1,
+"isEnabled": 1
+},
+{
+"id": "142017576",
+"name": "Chicken singapuri noodles",
+"price": 19000,
+"inStock": 1,
+"isEnabled": 1
+},
+{
+"id": "142017590",
+"name": "Chicken noodles",
+"price": 19000,
+"inStock": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+}
+],
+"itemAttribute": {
+"vegClassifier": "NONVEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955054",
+"menuFilterIds": [
+"NONVEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "22000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641258",
+"name": "Chicken manchurian dry",
+"category": "Non Veg Chinese Platte",
+"description": "Fried chicken pieces tossed in a tangy, spicy Indo-Chinese sauce of soy, garlic and chilli, served dry.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/10/15/9a848be1-edf0-4c75-a839-c210798aed03_0fd7e753-e94f-4176-a5c4-32e3c4649601.JPG",
+"inStock": 1,
+"price": 20000,
+"variants": {
+"variantGroups": [
+{
+"groupId": "66152584",
+"name": "Quantity",
+"variations": [
+{
+"name": "Half",
+"default": 1,
+"id": "200212983",
+"inStock": 1,
+"isEnabled": 1
+},
+{
+"name": "Full",
+"price": 18000,
+"id": "200212984",
+"inStock": 1,
+"isEnabled": 1
+}
+]
+}
+]
+},
+"variantsV2": {},
+"addons": [
+{
+"groupId": "257802818",
+"groupName": "Noodles",
+"choices": [
+{
+"id": "142017579",
+"name": "Chicken hakka noodles",
+"price": 19000,
+"inStock": 1,
+"isEnabled": 1
+},
+{
+"id": "142017582",
+"name": "Chicken schezwain noodles",
+"price": 19000,
+"inStock": 1,
+"isEnabled": 1
+},
+{
+"id": "142017576",
+"name": "Chicken singapuri noodles",
+"price": 19000,
+"inStock": 1,
+"isEnabled": 1
+},
+{
+"id": "142017590",
+"name": "Chicken noodles",
+"price": 19000,
+"inStock": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+}
+],
+"itemAttribute": {
+"vegClassifier": "NONVEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955056",
+"menuFilterIds": [
+"NONVEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "20000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641259",
+"name": "Chicken manchurian gravy",
+"category": "Non Veg Chinese Platte",
+"description": "Fried chicken pieces simmered in a tangy, savoury Indo-Chinese sauce of soy, garlic and ginger.",
+"inStock": 1,
+"price": 20000,
+"variants": {
+"variantGroups": [
+{
+"groupId": "66152585",
+"name": "Quantity",
+"variations": [
+{
+"name": "Half",
+"default": 1,
+"id": "200212985",
+"inStock": 1,
+"isEnabled": 1
+},
+{
+"name": "Full",
+"price": 20000,
+"id": "200212986",
+"inStock": 1,
+"isEnabled": 1
+}
+]
+}
+]
+},
+"variantsV2": {},
+"addons": [
+{
+"groupId": "257803474",
+"groupName": "Naan",
+"choices": [
+{
+"id": "142017588",
+"name": "Butter naan",
+"price": 4000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017591",
+"name": "Plain naan",
+"price": 3000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+}
+],
+"itemAttribute": {
+"vegClassifier": "NONVEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955057",
+"menuFilterIds": [
+"NONVEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "20000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+}
+],
+"subtitleSuffix": {},
+"image": "FOOD_CATALOG/IMAGES/CMS/2026/11/3/1e7ddbed-9b6f-4d1b-a409-f6438cf503e7_f45181c4-6ffa-4490-bd9b-01c26a196f8c.JPG",
+"categoryId": "66824698"
+}
+}
+},
+{
+"card": {
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.ItemCategory",
+"title": "Veg And Dal Corner",
+"itemCards": [
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641178",
+"name": "Mix veg",
+"category": "Veg And Dal Corner",
+"description": "Seasonal vegetables cooked together in a spiced onion and tomato masala.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/10/27/871d0108-8308-4546-83d4-eeb4a86d398d_361dec3c-7099-48c1-9007-9e8a59d22eac.JPG",
+"inStock": 1,
+"isVeg": 1,
+"price": 22000,
+"variants": {},
+"variantsV2": {},
+"addons": [
+{
+"groupId": "257803041",
+"groupName": "Naan",
+"choices": [
+{
+"id": "142017588",
+"name": "Butter naan",
+"price": 4000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017591",
+"name": "Plain naan",
+"price": 3000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+}
+],
+"itemAttribute": {
+"vegClassifier": "VEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955111",
+"menuFilterIds": [
+"VEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "22000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641176",
+"name": "Gobi masala",
+"category": "Veg And Dal Corner",
+"description": "Cauliflower cooked with onion, tomato and Indian spices in a thick masala gravy.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/10/15/822074ae-bf7b-4f29-b6ef-9c5be5b523b0_2b5b2b11-50a4-44d3-b786-1fe5099ac6b8.JPG",
+"inStock": 1,
+"isVeg": 1,
+"price": 22000,
+"variants": {},
+"variantsV2": {},
+"addons": [
+{
+"groupId": "257803457",
+"groupName": "Naan",
+"choices": [
+{
+"id": "142017588",
+"name": "Butter naan",
+"price": 4000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017591",
+"name": "Plain naan",
+"price": 3000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+}
+],
+"itemAttribute": {
+"vegClassifier": "VEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955081",
+"menuFilterIds": [
+"VEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "22000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641175",
+"name": "Dal makhani",
+"category": "Veg And Dal Corner",
+"description": "Black lentils and kidney beans slow-cooked with butter, cream and tomato into a rich, smooth North Indian preparation.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/10/27/45ab0adc-a2a8-452c-bdb7-f85d257c5987_6ce536e4-0e2b-4006-ab0a-d6495e3bc17f.JPG",
+"inStock": 1,
+"isVeg": 1,
+"price": 22000,
+"variants": {},
+"variantsV2": {},
+"addons": [
+{
+"groupId": "257803448",
+"groupName": "Naan",
+"choices": [
+{
+"id": "142017588",
+"name": "Butter naan",
+"price": 4000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017591",
+"name": "Plain naan",
+"price": 3000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+}
+],
+"itemAttribute": {
+"vegClassifier": "VEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955075",
+"menuFilterIds": [
+"VEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "22000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641181",
+"name": "Methi malai mutter",
+"category": "Veg And Dal Corner",
+"description": "North Indian curry of green peas and fenugreek leaves cooked in a creamy, mildly sweet gravy.",
+"inStock": 1,
+"isVeg": 1,
+"price": 28000,
+"variants": {},
+"variantsV2": {},
+"addons": [
+{
+"groupId": "257802979",
+"groupName": "Naan",
+"choices": [
+{
+"id": "142017588",
+"name": "Butter naan",
+"price": 4000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017591",
+"name": "Plain naan",
+"price": 3000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+}
+],
+"itemAttribute": {
+"vegClassifier": "VEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955107",
+"menuFilterIds": [
+"VEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "28000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641177",
+"name": "Aloo gobi",
+"category": "Veg And Dal Corner",
+"description": "Potatoes and cauliflower cooked together with onion, tomato and Indian spices.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/10/15/09e926ad-cd5f-4752-9ba4-6a633378d544_005cfcbb-1d65-41ba-a688-f27477e49423.JPG",
+"inStock": 1,
+"isVeg": 1,
+"price": 22000,
+"variants": {},
+"variantsV2": {},
+"itemAttribute": {
+"vegClassifier": "VEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955031",
+"menuFilterIds": [
+"VEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "22000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641179",
+"name": "Dal tadka",
+"category": "Veg And Dal Corner",
+"description": "Yellow lentils cooked until soft and finished with a tempering of cumin, garlic, dried red chilli and ghee.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/11/3/2c4e7502-1888-433d-b603-0fd590ef7f10_dd3713d8-e4b4-4e0c-9d48-70d5d9038f6d.JPG",
+"inStock": 1,
+"isVeg": 1,
+"price": 22000,
+"variants": {},
+"variantsV2": {},
+"addons": [
+{
+"groupId": "257802931",
+"groupName": "Naan",
+"choices": [
+{
+"id": "142017588",
+"name": "Butter naan",
+"price": 4000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017591",
+"name": "Plain naan",
+"price": 3000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+}
+],
+"itemAttribute": {
+"vegClassifier": "VEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955076",
+"menuFilterIds": [
+"VEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "22000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641180",
+"name": "Aloo mutter",
+"category": "Veg And Dal Corner",
+"description": "North Indian curry of potatoes and green peas cooked in an onion and tomato gravy with spices.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/2/18/a432879b-65f8-499f-afa8-5156d1a19ff3_4d455c83-b696-4252-af31-f83f906581c8.JPG",
+"inStock": 1,
+"isVeg": 1,
+"price": 22000,
+"variants": {},
+"variantsV2": {},
+"addons": [
+{
+"groupId": "257803046",
+"groupName": "Naan",
+"choices": [
+{
+"id": "142017588",
+"name": "Butter naan",
+"price": 4000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017591",
+"name": "Plain naan",
+"price": 3000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+}
+],
+"itemAttribute": {
+"vegClassifier": "VEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955032",
+"menuFilterIds": [
+"VEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "22000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+}
+],
+"subtitleSuffix": {},
+"image": "FOOD_CATALOG/IMAGES/CMS/2026/10/27/45ab0adc-a2a8-452c-bdb7-f85d257c5987_6ce536e4-0e2b-4006-ab0a-d6495e3bc17f.JPG",
+"categoryId": "66824686"
+}
+}
+},
+{
+"card": {
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.ItemCategory",
+"title": "Noodles",
+"itemCards": [
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641151",
+"name": "Veg schezwan noodles",
+"category": "Noodles",
+"description": "Noodles stir-fried with vegetables in a hot and spicy Schezwan chilli and garlic sauce.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/10/15/ddf50386-ad46-4b1f-852c-2bc168dd1c2c_0ce061f5-38b3-439a-bfba-7d1226f93b86.JPG",
+"inStock": 1,
+"isVeg": 1,
+"price": 15000,
+"variants": {},
+"variantsV2": {},
+"itemAttribute": {
+"vegClassifier": "VEG"
+},
+"ribbon": {
+"text": "Bestseller",
+"textColor": "#ffffff",
+"topBackgroundColor": "#d53d4c",
+"bottomBackgroundColor": "#b02331"
+},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"isBestseller": true,
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955163",
+"menuFilterIds": [
+"bestseller",
+"VEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "15000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641149",
+"name": "Veg singapuri noodles",
+"category": "Noodles",
+"description": "Thin rice noodles stir-fried with vegetables and curry powder for a mildly spiced, Singapore-style flavour.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/2/6/51fa4047-42bd-41ea-9e98-4a4c033abfa2_f072cbe9-0029-4527-96c9-371b8ab463a7.JPG",
+"inStock": 1,
+"isVeg": 1,
+"price": 15000,
+"variants": {},
+"variantsV2": {},
+"itemAttribute": {
+"vegClassifier": "VEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {
+"rating": "2.5",
+"ratingCount": "7 ratings",
+"ratingCountV2": "7"
+},
+"ratingsPresentationConfig": {
+"bgGradient": {
+"colours": [
+"#FFF0CD",
+"#00FFFFFF"
+],
+"gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+},
+"ratingIconColor": "rating_low",
+"ratingTextColor": "rating_low",
+"ratingCountTextColor": "rating_low",
+"ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+"ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+}
+},
+"parentId": "110955164",
+"menuFilterIds": [
+"VEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "15000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641148",
+"name": "Veg hakka noodles",
+"category": "Noodles",
+"description": "Noodles stir-fried with shredded cabbage, carrot, capsicum and soy sauce in Indo-Chinese style.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/10/15/11aa4503-c015-47ef-b126-e75e818cd6f8_e2c6cbe0-cf8e-43fd-9ad4-cd841ee2bfac.JPG",
+"inStock": 1,
+"isVeg": 1,
+"price": 15000,
+"variants": {},
+"variantsV2": {},
+"itemAttribute": {
+"vegClassifier": "VEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955157",
+"menuFilterIds": [
+"VEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "15000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641147",
+"name": "Veg noodles",
+"category": "Noodles",
+"description": "Noodles stir-fried with shredded vegetables and soy sauce in Indo-Chinese style.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/10/27/e345c940-7977-4103-9ae8-e398b9c502e7_cb13da80-0691-42c0-98bd-b5efbd11a52d.JPG",
+"inStock": 1,
+"isVeg": 1,
+"price": 13000,
+"variants": {},
+"variantsV2": {},
+"itemAttribute": {
+"vegClassifier": "VEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955160",
+"menuFilterIds": [
+"VEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "13000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641150",
+"name": "Veg chilli garlic noodles",
+"category": "Noodles",
+"description": "Noodles stir-fried with vegetables, garlic, red chilli and soy sauce in Indo-Chinese style.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/10/9/e3a02eea-a3ca-4506-a25d-c2dc8f9384af_bc1376df-cbda-4833-aac7-0650e0bd7235.JPG",
+"inStock": 1,
+"isVeg": 1,
+"price": 18000,
+"variants": {},
+"variantsV2": {},
+"itemAttribute": {
+"vegClassifier": "VEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955155",
+"menuFilterIds": [
+"VEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "18000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+}
+],
+"subtitleSuffix": {},
+"image": "FOOD_CATALOG/IMAGES/CMS/2026/10/27/e345c940-7977-4103-9ae8-e398b9c502e7_cb13da80-0691-42c0-98bd-b5efbd11a52d.JPG",
+"categoryId": "66824682"
+}
+}
+},
+{
+"card": {
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.ItemCategory",
+"title": "Pulao",
+"itemCards": [
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641186",
+"name": "Veg. biryani",
+"category": "Pulao",
+"description": "Basmati rice layered with mixed vegetables, whole spices and herbs, and slow-cooked until fragrant.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/2/8/e17f8fb5-52f0-4f61-b62a-3478e68b6c8f_d1798d09-6f36-452e-a9cc-bb54ee97c792.JPG",
+"inStock": 1,
+"isVeg": 1,
+"price": 22000,
+"variants": {},
+"variantsV2": {},
+"addons": [
+{
+"groupId": "257802813",
+"groupName": "Raita",
+"choices": [
+{
+"id": "142017578",
+"name": "Boondi raita",
+"price": 7000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+},
+{
+"groupId": "257802810",
+"groupName": "Kebab",
+"choices": [
+{
+"id": "142017580",
+"name": "Chicken seekh kabab",
+"price": 18000,
+"inStock": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+}
+],
+"itemAttribute": {
+"vegClassifier": "VEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955154",
+"menuFilterIds": [
+"VEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "22000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641182",
+"name": "Veg. pulao",
+"category": "Pulao",
+"description": "Basmati rice cooked with mixed vegetables and mild whole spices until fragrant.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/1/29/ca1bd23f-3591-41dd-9013-9ec960f511b5_cd109be4-80aa-4efe-be8a-90e50fd7eac9.JPG",
+"inStock": 1,
+"isVeg": 1,
+"price": 18000,
+"variants": {},
+"variantsV2": {},
+"addons": [
+{
+"groupId": "257803464",
+"groupName": "Raita",
+"choices": [
+{
+"id": "142017589",
+"name": "Mix raita",
+"price": 8000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+}
+],
+"itemAttribute": {
+"vegClassifier": "VEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955161",
+"menuFilterIds": [
+"VEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "18000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641185",
+"name": "Plain rice",
+"category": "Pulao",
+"description": "Long-grain rice boiled until soft and fluffy.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/10/15/019f77df-e1ef-4c19-8a43-ff29e9163047_8d289ad5-9790-4b24-b5b0-8d0a3a29974c.JPG",
+"inStock": 1,
+"isVeg": 1,
+"price": 10000,
+"variants": {},
+"variantsV2": {},
+"itemAttribute": {
+"vegClassifier": "VEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955138",
+"menuFilterIds": [
+"VEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "10000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641188",
+"name": "Chicken biryani",
+"category": "Pulao",
+"description": "Basmati rice layered with marinated chicken and whole spices, slow-cooked on dum until fragrant.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/10/15/8abb5301-f253-4457-8218-f91088fce8dd_5d4a190a-b960-4a31-a6be-3aa75693ba09.JPG",
+"inStock": 1,
+"price": 24000,
+"variants": {},
+"variantsV2": {},
+"addons": [
+{
+"groupId": "257802869",
+"groupName": "Kebab",
+"choices": [
+{
+"id": "142017580",
+"name": "Chicken seekh kabab",
+"price": 18000,
+"inStock": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+}
+],
+"itemAttribute": {
+"vegClassifier": "NONVEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955042",
+"menuFilterIds": [
+"NONVEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "24000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641183",
+"name": "Peas pulao",
+"category": "Pulao",
+"description": "Basmati rice cooked with green peas and whole spices into a lightly spiced, fragrant dish.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/10/15/82571f0a-5ffc-40f3-8a00-6e1d70523ec4_2b9e3fd0-55bd-4fdc-b2e3-c59fe8afb078.JPG",
+"inStock": 1,
+"isVeg": 1,
+"price": 16000,
+"variants": {},
+"variantsV2": {},
+"addons": [
+{
+"groupId": "257802866",
+"groupName": "Raita",
+"choices": [
+{
+"id": "142017578",
+"name": "Boondi raita",
+"price": 7000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+}
+],
+"itemAttribute": {
+"vegClassifier": "VEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955136",
+"menuFilterIds": [
+"VEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "16000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641184",
+"name": "Jeera rice",
+"category": "Pulao",
+"description": "Long-grain basmati rice cooked with whole cumin seeds and a little ghee or oil.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/10/15/b7bdbea2-1e99-4288-817e-884e2df1f505_0ea5f497-ade3-47ec-97fa-208e86f84894.JPG",
+"inStock": 1,
+"isVeg": 1,
+"price": 13000,
+"variants": {},
+"variantsV2": {},
+"itemAttribute": {
+"vegClassifier": "VEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955091",
+"menuFilterIds": [
+"VEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "13000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641187",
+"name": "Veg fried rice",
+"category": "Pulao",
+"description": "Rice stir-fried over high heat with mixed vegetables, soy sauce and spring onion in Indo-Chinese style.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/10/27/e3a34051-d5c4-4a7e-9a4f-13594b229e5f_5704e237-ae92-4817-bde5-175eab22bc76.JPG",
+"inStock": 1,
+"isVeg": 1,
+"price": 15000,
+"variants": {},
+"variantsV2": {},
+"itemAttribute": {
+"vegClassifier": "VEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955156",
+"menuFilterIds": [
+"VEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "15000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+}
+],
+"subtitleSuffix": {},
+"image": "FOOD_CATALOG/IMAGES/CMS/2026/1/29/ca1bd23f-3591-41dd-9013-9ec960f511b5_cd109be4-80aa-4efe-be8a-90e50fd7eac9.JPG",
+"categoryId": "66824687"
+}
+}
+},
+{
+"card": {
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.ItemCategory",
+"title": "Non Veg Noodles",
+"itemCards": [
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641152",
+"name": "Chicken noodles",
+"category": "Non Veg Noodles",
+"description": "Noodles stir-fried with chicken, shredded vegetables and soy sauce in Indo-Chinese style.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/11/3/667cac79-0fa8-46be-9973-5ea0088d3fc7_8aa2076b-1467-4610-a59b-ddd4f55d8599.JPG",
+"inStock": 1,
+"price": 19000,
+"variants": {},
+"variantsV2": {},
+"itemAttribute": {
+"vegClassifier": "NONVEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955059",
+"menuFilterIds": [
+"NONVEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "19000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641153",
+"name": "Chicken hakka noodles",
+"category": "Non Veg Noodles",
+"description": "Noodles stir-fried with chicken, shredded vegetables and soy sauce in Indo-Chinese style.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/10/15/6cc76c5c-d7f6-48d2-a324-8352863a7149_182e9f28-d151-4263-be6c-1341393a0594.JPG",
+"inStock": 1,
+"price": 19000,
+"variants": {},
+"variantsV2": {},
+"itemAttribute": {
+"vegClassifier": "NONVEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955049",
+"menuFilterIds": [
+"NONVEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "19000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641155",
+"name": "Chicken chilli garlic noodl",
+"category": "Non Veg Noodles",
+"inStock": 1,
+"price": 19000,
+"variants": {},
+"variantsV2": {},
+"itemAttribute": {
+"vegClassifier": "NONVEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955044",
+"menuFilterIds": [
+"NONVEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_final_price": "0",
+"swiggy_listing_price": "19000"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641154",
+"name": "Chicken singapuri noodles",
+"category": "Non Veg Noodles",
+"description": "Thin rice noodles stir-fried with chicken and vegetables and curry powder for a mildly spiced, Singapore-style flavour.",
+"inStock": 1,
+"price": 19000,
+"variants": {},
+"variantsV2": {},
+"itemAttribute": {
+"vegClassifier": "NONVEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955063",
+"menuFilterIds": [
+"NONVEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "19000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641156",
+"name": "Chicken schezwain noodles",
+"category": "Non Veg Noodles",
+"inStock": 1,
+"price": 19000,
+"variants": {},
+"variantsV2": {},
+"itemAttribute": {
+"vegClassifier": "NONVEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955061",
+"menuFilterIds": [
+"NONVEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "19000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+}
+],
+"subtitleSuffix": {},
+"image": "FOOD_CATALOG/IMAGES/CMS/2026/11/3/667cac79-0fa8-46be-9973-5ea0088d3fc7_8aa2076b-1467-4610-a59b-ddd4f55d8599.JPG",
+"categoryId": "66824683"
+}
+}
+},
+{
+"card": {
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.ItemCategory",
+"title": "Veg Tandoori Starters",
+"itemCards": [
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641141",
+"name": "Mushroom tikka",
+"category": "Veg Tandoori Starters",
+"description": "Button mushrooms marinated in spiced yoghurt and grilled in a clay oven.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/10/15/7fb6c621-6a9a-451d-8189-912d2acc8f38_8400c28e-6bcf-4180-bd04-fae2a567fda0.JPG",
+"inStock": 1,
+"isVeg": 1,
+"price": 18000,
+"variants": {
+"variantGroups": [
+{
+"groupId": "66152547",
+"name": "Quantity",
+"variations": [
+{
+"name": "Half",
+"default": 1,
+"id": "200212909",
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"name": "Full",
+"price": 12000,
+"id": "200212910",
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+]
+}
+]
+},
+"variantsV2": {},
+"addons": [
+{
+"groupId": "257802637",
+"groupName": "Roti",
+"choices": [
+{
+"id": "142017575",
+"name": "Missi roti",
+"price": 5000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017583",
+"name": "Butter roti",
+"price": 1500,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017587",
+"name": "Tandoori roti",
+"price": 1300,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+},
+{
+"groupId": "257802635",
+"groupName": "Naan",
+"choices": [
+{
+"id": "142017588",
+"name": "Butter naan",
+"price": 4000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017591",
+"name": "Plain naan",
+"price": 3000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+}
+],
+"itemAttribute": {
+"vegClassifier": "VEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955113",
+"menuFilterIds": [
+"VEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "18000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641140",
+"name": "Achari paneer tikka",
+"category": "Veg Tandoori Starters",
+"description": "Cottage cheese marinated in a tangy pickle-style spice blend of fennel, mustard and nigella seeds, then grilled in a clay oven.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/10/15/9dbf9a5c-2523-4439-817a-c02c5f838576_6f90a1ac-a5b5-4b70-9644-125f669cdeb3.JPG",
+"inStock": 1,
+"isVeg": 1,
+"price": 18000,
+"variants": {
+"variantGroups": [
+{
+"groupId": "66152546",
+"name": "Quantity",
+"variations": [
+{
+"name": "Half",
+"default": 1,
+"id": "200212907",
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"name": "Full",
+"price": 12000,
+"id": "200212908",
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+]
+}
+]
+},
+"variantsV2": {},
+"addons": [
+{
+"groupId": "257802554",
+"groupName": "Naan",
+"choices": [
+{
+"id": "142017588",
+"name": "Butter naan",
+"price": 4000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017591",
+"name": "Plain naan",
+"price": 3000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+},
+{
+"groupId": "257802556",
+"groupName": "Roti",
+"choices": [
+{
+"id": "142017575",
+"name": "Missi roti",
+"price": 5000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017583",
+"name": "Butter roti",
+"price": 1500,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017587",
+"name": "Tandoori roti",
+"price": 1300,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+}
+],
+"itemAttribute": {
+"vegClassifier": "VEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955028",
+"menuFilterIds": [
+"VEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "18000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641139",
+"name": "Paneer tikka",
+"category": "Veg Tandoori Starters",
+"description": "Cottage cheese cubes marinated in spiced yoghurt and grilled in a clay oven with onion and capsicum.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/10/15/e101083e-d962-407f-9aaa-f4d6d7d89edd_34f88e63-aa0d-4056-9404-a435afe23c52.JPG",
+"inStock": 1,
+"isVeg": 1,
+"price": 18000,
+"variants": {
+"variantGroups": [
+{
+"groupId": "66152545",
+"name": "Quantity",
+"variations": [
+{
+"name": "Half",
+"default": 1,
+"id": "200212905",
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"name": "Full",
+"price": 12000,
+"id": "200212906",
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+]
+}
+]
+},
+"variantsV2": {},
+"addons": [
+{
+"groupId": "257802712",
+"groupName": "Roti",
+"choices": [
+{
+"id": "142017575",
+"name": "Missi roti",
+"price": 5000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017583",
+"name": "Butter roti",
+"price": 1500,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017587",
+"name": "Tandoori roti",
+"price": 1300,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+},
+{
+"groupId": "257802710",
+"groupName": "Naan",
+"choices": [
+{
+"id": "142017588",
+"name": "Butter naan",
+"price": 4000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017591",
+"name": "Plain naan",
+"price": 3000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+}
+],
+"itemAttribute": {
+"vegClassifier": "VEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955134",
+"menuFilterIds": [
+"VEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "18000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641142",
+"name": "Malai paneer tikka",
+"category": "Veg Tandoori Starters",
+"description": "Cottage cheese marinated in cream, cheese and mild spices, then grilled in a clay oven.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/10/15/068430a4-1b26-4920-bec3-d57d3a314a82_296e9c7f-478c-4132-8b18-ed37f765a161.JPG",
+"inStock": 1,
+"isVeg": 1,
+"price": 18000,
+"variants": {
+"variantGroups": [
+{
+"groupId": "66152548",
+"name": "Quantity",
+"variations": [
+{
+"name": "Half",
+"default": 1,
+"id": "200212911",
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"name": "Full",
+"price": 12000,
+"id": "200212912",
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+]
+}
+]
+},
+"variantsV2": {},
+"addons": [
+{
+"groupId": "257802565",
+"groupName": "Roti",
+"choices": [
+{
+"id": "142017575",
+"name": "Missi roti",
+"price": 5000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017583",
+"name": "Butter roti",
+"price": 1500,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017587",
+"name": "Tandoori roti",
+"price": 1300,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+},
+{
+"groupId": "257802561",
+"groupName": "Naan",
+"choices": [
+{
+"id": "142017588",
+"name": "Butter naan",
+"price": 4000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017591",
+"name": "Plain naan",
+"price": 3000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+}
+],
+"itemAttribute": {
+"vegClassifier": "VEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955103",
+"menuFilterIds": [
+"VEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "18000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+}
+],
+"subtitleSuffix": {},
+"image": "FOOD_CATALOG/IMAGES/CMS/2026/10/15/e101083e-d962-407f-9aaa-f4d6d7d89edd_34f88e63-aa0d-4056-9404-a435afe23c52.JPG",
+"categoryId": "66824680"
+}
+}
+},
+{
+"card": {
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.ItemCategory",
+"title": "Raita And Salad",
+"itemCards": [
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641189",
+"name": "Boondi raita",
+"category": "Raita And Salad",
+"description": "Chilled yoghurt whisked with tiny fried gram flour pearls and lightly seasoned with roasted cumin and salt.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/10/15/4a37d495-218a-4a5b-8609-3e55b06eb9ee_43ec99ae-440c-476d-947a-64cca303d5a6.JPG",
+"inStock": 1,
+"isVeg": 1,
+"price": 7000,
+"variants": {},
+"variantsV2": {},
+"itemAttribute": {
+"vegClassifier": "VEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955034",
+"menuFilterIds": [
+"VEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "7000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641190",
+"name": "Mix raita",
+"category": "Raita And Salad",
+"description": "Chilled yoghurt mixed with chopped vegetables and seasoned with roasted cumin and salt.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/11/3/acd918e9-9412-4693-8870-6c7d1d762f52_27a8e929-30b5-464c-85fd-1dda6684c82f.JPG",
+"inStock": 1,
+"isVeg": 1,
+"price": 8000,
+"variants": {},
+"variantsV2": {},
+"itemAttribute": {
+"vegClassifier": "VEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955110",
+"menuFilterIds": [
+"VEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_final_price": "0",
+"swiggy_listing_price": "8000"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641191",
+"name": "Green salad",
+"category": "Raita And Salad",
+"description": "Fresh sliced cucumber, onion, tomato and carrot served raw with a squeeze of lemon.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/10/15/42947a72-85dc-4d63-ad3d-f32b3948d7e1_e32a1a0b-d764-4b41-a56c-a8f428a309b5.JPG",
+"inStock": 1,
+"isVeg": 1,
+"price": 8000,
+"variants": {},
+"variantsV2": {},
+"itemAttribute": {
+"vegClassifier": "VEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955082",
+"menuFilterIds": [
+"VEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "8000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+}
+],
+"subtitleSuffix": {},
+"image": "FOOD_CATALOG/IMAGES/CMS/2026/10/15/4a37d495-218a-4a5b-8609-3e55b06eb9ee_43ec99ae-440c-476d-947a-64cca303d5a6.JPG",
+"categoryId": "66824688"
+}
+}
+},
+{
+"card": {
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.ItemCategory",
+"title": "Mutton Corner",
+"itemCards": [
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641289",
+"name": "Mutton curry",
+"category": "Mutton Corner",
+"description": "Mutton pieces slow-cooked in a spiced onion and tomato gravy with ginger, garlic and Indian spices.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/11/3/229e8bc3-f61b-4fec-b909-573bb5c62c8f_cf8a314e-83a4-472b-8638-8d1126acd486.JPG",
+"price": 45000,
+"variants": {
+"variantGroups": [
+{
+"groupId": "66152604",
+"name": "Quantity",
+"variations": [
+{
+"name": "Half",
+"default": 1,
+"id": "200213023",
+"inStock": 1,
+"isEnabled": 1
+},
+{
+"name": "Full",
+"price": 38000,
+"id": "200213024",
+"inStock": 1,
+"isEnabled": 1
+}
+]
+}
+]
+},
+"variantsV2": {},
+"addons": [
+{
+"groupId": "257803210",
+"groupName": "Naan",
+"choices": [
+{
+"id": "142017588",
+"name": "Butter naan",
+"price": 4000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017591",
+"name": "Plain naan",
+"price": 3000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+}
+],
+"nextAvailableAtMessage": "Next available at 6 am, tomorrow",
+"itemAttribute": {
+"vegClassifier": "NONVEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955115",
+"menuFilterIds": [
+"NONVEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "45000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641290",
+"name": "Mutton rogan josh",
+"category": "Mutton Corner",
+"description": "Kashmiri-style mutton curry cooked in a gravy of yoghurt, Kashmiri red chilli and aromatic spices.",
+"imageId": "FOOD_CATALOG/IMAGES/CMS/2026/11/3/57bc1712-80af-4914-b284-2a64b578714f_8e93a8f1-5326-4d8d-a320-1446bb755591.JPG",
+"price": 37000,
+"variants": {
+"variantGroups": [
+{
+"groupId": "66152605",
+"name": "Quantity",
+"variations": [
+{
+"name": "Half",
+"default": 1,
+"id": "200213025",
+"inStock": 1,
+"isEnabled": 1
+},
+{
+"name": "Full",
+"price": 38000,
+"id": "200213026",
+"inStock": 1,
+"isEnabled": 1
+}
+]
+}
+]
+},
+"variantsV2": {},
+"addons": [
+{
+"groupId": "257803486",
+"groupName": "Naan",
+"choices": [
+{
+"id": "142017588",
+"name": "Butter naan",
+"price": 4000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017591",
+"name": "Plain naan",
+"price": 3000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+}
+],
+"nextAvailableAtMessage": "Next available at 6 am, tomorrow",
+"itemAttribute": {
+"vegClassifier": "NONVEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955116",
+"menuFilterIds": [
+"NONVEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "37000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+},
+{
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+"info": {
+"id": "182641288",
+"name": "Khada masala mutton",
+"category": "Mutton Corner",
+"price": 37000,
+"variants": {
+"variantGroups": [
+{
+"groupId": "66152603",
+"name": "Quantity",
+"variations": [
+{
+"name": "Half",
+"default": 1,
+"id": "200213021",
+"inStock": 1,
+"isEnabled": 1
+},
+{
+"name": "Full",
+"price": 38000,
+"id": "200213022",
+"inStock": 1,
+"isEnabled": 1
+}
+]
+}
+]
+},
+"variantsV2": {},
+"addons": [
+{
+"groupId": "257803116",
+"groupName": "Naan",
+"choices": [
+{
+"id": "142017588",
+"name": "Butter naan",
+"price": 4000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+},
+{
+"id": "142017591",
+"name": "Plain naan",
+"price": 3000,
+"inStock": 1,
+"isVeg": 1,
+"isEnabled": 1
+}
+],
+"maxAddons": -1,
+"maxFreeAddons": -1
+}
+],
+"nextAvailableAtMessage": "Next available at 6 am, tomorrow",
+"itemAttribute": {
+"vegClassifier": "NONVEG"
+},
+"ribbon": {},
+"type": "ITEM",
+"itemBadge": {},
+"badgesV2": {},
+"ratings": {
+"aggregatedRating": {}
+},
+"parentId": "110955097",
+"menuFilterIds": [
+"NONVEG"
+],
+"priceComparisonComms": {},
+"instrumentationMetaMap": {
+"swiggy_listing_price": "37000",
+"swiggy_final_price": "0"
+}
+},
+"analytics": {},
+"hideRestaurantDetails": true
+}
+}
+],
+"subtitleSuffix": {},
+"image": "FOOD_CATALOG/IMAGES/CMS/2026/11/3/229e8bc3-f61b-4fec-b909-573bb5c62c8f_cf8a314e-83a4-472b-8638-8d1126acd486.JPG",
+"categoryId": "66824702"
+}
+}
+},
+{
+"card": {
+"card": {
+"@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.GridWidget",
+"header": {
+"title": "Related to Uttaranchal Foody",
+"headerStyling": {
+"padding": {
+"left": 20,
+"top": 24,
+"bottom": 16
+},
+"titleSize": 18,
+"subtitleSize": 14,
+"titleColor": "#3e4152",
+"titleFontName": "FONT_NAME_ALL_CAPS_AC1"
+}
+},
+"layout": {
+"rows": 1,
+"columns": 6,
+"horizontalScrollEnabled": true,
+"widgetPadding": {},
+"containerStyle": {
+"containerPadding": {
+"left": 8,
+"right": 12,
+"bottom": 16
+}
+},
+"scrollBar": {
+"scrollThumbColor": "#E46D47",
+"scrollTrackColor": "#E4E4E4",
+"width": 54,
+"height": 4,
+"scrollStyling": {
+"padding": {
+"top": 6,
+"bottom": 24
+}
+}
+},
+"backgroundColor": "#F1F8FF",
+"widgetBorderStyle": {
+"top": {
+"color": "#E7F4FD",
+"height": 1
+},
+"bottom": {
+"color": "#E7F4FD",
+"height": 1
+},
+"left": {},
+"right": {}
+},
+"widgetTheme": {
+"defaultMode": {
+"backgroundColour": "#F0F0F5",
+"theme": "THEME_TYPE_LIGHT",
+"themeVariant": "THEME_VARIANT_DEFAULT"
+},
+"darkMode": {
+"backgroundColour": "#1B3028",
+"theme": "THEME_TYPE_DARK",
+"themeVariant": "THEME_VARIANT_DEFAULT"
+}
+}
+},
+"id": "adsOnlyMenuSimilarRestaurantWidgetUX4Test",
+"gridElements": {
+"infoWithStyle": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.SimilarRestaurantsInfoWithStyle",
+"restaurants": [
+{
+"info": {
+"id": "1120572",
+"name": "Vatika",
+"slugs": {
+"city": "Faridabad"
+},
+"cloudinaryImageId": "RX_THUMBNAIL/IMAGES/VENDOR/2025/6/13/db6a6613-aab1-4711-9932-5a03eae3bf90_1120572.jpg",
+"locality": "Greenfields_FBD",
+"areaName": "Charmwood Village",
+"costForTwo": "₹800 for two",
+"cuisines": [
+"North Indian"
+],
+"avgRating": 3.9,
+"parentId": "221677",
+"avgRatingString": "3.9",
+"totalRatingsString": "33",
+"adTrackingId": "cid=12ba5ef5-5a93-4307-9004-1f05e98bd01f~p=0~adgrpid=12ba5ef5-5a93-4307-9004-1f05e98bd01f#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=1120572~bid_price=12~plpr=HOME#SIMILAR_ENTITY~eid=a66bc157-5fc2-4eb9-aa51-6e929176a3e6~srvts=1797093752224~arid=1211479",
+"sla": {
+"deliveryTime": 50,
+"lastMileTravel": 5.5,
+"serviceability": "SERVICEABLE",
+"slaString": "45-55 mins",
+"lastMileTravelString": "5.5 km",
+"iconType": "ICON_TYPE_EMPTY"
+},
+"availability": {
+"nextCloseTime": "2026-12-12 23:00:00",
+"opened": true
+},
+"badges": {},
+"isOpen": true,
+"aggregatedDiscountInfoV2": {},
+"badgesV2": {
+"entityBadges": {
+"textBased": {},
+"imageBased": {},
+"textExtendedBadges": {}
+}
+},
+"cta": {
+"link": "https://www.swiggy.com/city/faridabad/vatika-greenfields-fbd-charmwood-village-rest1120572",
+"text": "RESTAURANT_MENU",
+"type": "DEEPLINK"
+},
+"differentiatedUi": {
+"displayType": "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
+"differentiatedUiMediaDetails": {
+"mediaType": "ADS_MEDIA_ENUM_IMAGE"
+}
+},
+"reviewsSummary": {},
+"displayType": "RESTAURANT_DISPLAY_TYPE_DEFAULT",
+"restaurantOfferPresentationInfo": {},
+"externalRatings": {
+"aggregatedRating": {
+"rating": "--"
+}
+},
+"ratingsDisplayPreference": "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY",
+"campaignId": "12ba5ef5-5a93-4307-9004-1f05e98bd01f",
+"priceComparisonComms": {}
+},
+"analytics": {
+"screenName": "ux4-home-page",
+"context": "",
+"objectValue": "1120572",
+"impressionObjectName": "impression-similar-restaurant-item-ad",
+"clickObjectName": "click-similar-restaurant-item-ad"
+},
+"cta": {
+"link": "https://www.swiggy.com/city/faridabad/vatika-greenfields-fbd-charmwood-village-rest1120572",
+"text": "RESTAURANT_MENU",
+"type": "DEEPLINK"
+}
+},
+{
+"info": {
+"id": "871190",
+"name": "The Flavour Junction",
+"slugs": {
+"city": "Faridabad"
+},
+"cloudinaryImageId": "RX_THUMBNAIL/IMAGES/VENDOR/2024/4/16/eebf1cc9-5e5b-4334-a712-7f59209b2d0f_871190.JPG",
+"locality": "Greenfields",
+"areaName": "Greenfields_FBD",
+"costForTwo": "₹200 for two",
+"cuisines": [
+"Chinese",
+"Continental",
+"Indian",
+"Beverages"
+],
+"avgRating": 3.6,
+"veg": true,
+"parentId": "445614",
+"avgRatingString": "3.6",
+"totalRatingsString": "71",
+"adTrackingId": "cid=cf2d8a5b-ffe7-49f0-97c7-9049ccac6abd~p=1~adgrpid=cf2d8a5b-ffe7-49f0-97c7-9049ccac6abd#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=871190~bid_price=15~plpr=HOME#SIMILAR_ENTITY~eid=d2d21af7-a461-4b62-8112-5e32cacc7ad5~srvts=1797093752224~arid=1211479",
+"sla": {
+"deliveryTime": 39,
+"lastMileTravel": 4,
+"serviceability": "SERVICEABLE",
+"slaString": "35-45 mins",
+"lastMileTravelString": "4.0 km",
+"iconType": "ICON_TYPE_EMPTY"
+},
+"availability": {
+"nextCloseTime": "2026-12-12 23:00:00",
+"opened": true
+},
+"badges": {
+"imageBadges": [
+{
+"imageId": "v1695133679/badges/Pure_Veg111.png",
+"description": "Serves only 100% vegetarian food, with no non-veg items."
+}
+]
+},
+"isOpen": true,
+"aggregatedDiscountInfoV2": {},
+"badgesV2": {
+"entityBadges": {
+"textBased": {},
+"imageBased": {
+"badgeObject": [
+{
+"attributes": {
+"imageId": "v1695133679/badges/Pure_Veg111.png",
+"description": "Serves only 100% vegetarian food, with no non-veg items.",
+"theme": ""
+}
+}
+]
+},
+"textExtendedBadges": {}
+}
+},
+"cta": {
+"link": "https://www.swiggy.com/city/faridabad/the-flavour-junction-greenfields-greenfields-fbd-rest871190",
+"text": "RESTAURANT_MENU",
+"type": "DEEPLINK"
+},
+"differentiatedUi": {
+"displayType": "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
+"differentiatedUiMediaDetails": {
+"mediaType": "ADS_MEDIA_ENUM_IMAGE"
+}
+},
+"reviewsSummary": {},
+"displayType": "RESTAURANT_DISPLAY_TYPE_DEFAULT",
+"restaurantOfferPresentationInfo": {},
+"externalRatings": {
+"aggregatedRating": {
+"rating": "--"
+}
+},
+"ratingsDisplayPreference": "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY",
+"campaignId": "cf2d8a5b-ffe7-49f0-97c7-9049ccac6abd",
+"priceComparisonComms": {}
+},
+"analytics": {
+"screenName": "ux4-home-page",
+"context": "",
+"objectValue": "871190",
+"impressionObjectName": "impression-similar-restaurant-item-ad",
+"clickObjectName": "click-similar-restaurant-item-ad"
+},
+"cta": {
+"link": "https://www.swiggy.com/city/faridabad/the-flavour-junction-greenfields-greenfields-fbd-rest871190",
+"text": "RESTAURANT_MENU",
+"type": "DEEPLINK"
+}
+},
+{
+"info": {
+"id": "1390605",
+"name": "The Tandoori Times",
+"slugs": {
+"city": "Faridabad"
+},
+"cloudinaryImageId": "RX_THUMBNAIL/IMAGES/VENDOR/2026/6/30/5f06a428-8479-4015-a931-514a37e8e177_1390605.jpg",
+"locality": "Greenfields_FBD",
+"areaName": "Sector 37",
+"costForTwo": "₹350 for two",
+"cuisines": [
+"North Indian",
+"Tandoor",
+"Kebabs",
+"Biryani",
+"Indian",
+"Grill"
+],
+"avgRating": 4.4,
+"parentId": "214485",
+"avgRatingString": "4.4",
+"totalRatingsString": "34",
+"adTrackingId": "cid=8582be64-d5f3-4e4b-8f19-81b26375c508~p=2~adgrpid=8582be64-d5f3-4e4b-8f19-81b26375c508#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=1390605~bid_price=30~plpr=HOME#SIMILAR_ENTITY~eid=55bdfe28-d32a-4e17-a626-1e8b407eac3e~srvts=1797093752224~arid=1211479",
+"sla": {
+"deliveryTime": 45,
+"lastMileTravel": 5,
+"serviceability": "SERVICEABLE",
+"slaString": "40-45 mins",
+"lastMileTravelString": "5.0 km",
+"iconType": "ICON_TYPE_EMPTY"
+},
+"availability": {
+"nextCloseTime": "2026-12-12 23:00:00",
+"opened": true
+},
+"badges": {},
+"isOpen": true,
+"aggregatedDiscountInfoV2": {},
+"badgesV2": {
+"entityBadges": {
+"imageBased": {},
+"textExtendedBadges": {},
+"textBased": {}
+}
+},
+"cta": {
+"link": "https://www.swiggy.com/city/faridabad/the-tandoori-times-greenfields-fbd-sector-37-rest1390605",
+"text": "RESTAURANT_MENU",
+"type": "DEEPLINK"
+},
+"differentiatedUi": {
+"displayType": "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
+"differentiatedUiMediaDetails": {
+"mediaType": "ADS_MEDIA_ENUM_IMAGE"
+}
+},
+"reviewsSummary": {},
+"displayType": "RESTAURANT_DISPLAY_TYPE_DEFAULT",
+"isNewlyOnboarded": true,
+"restaurantOfferPresentationInfo": {},
+"externalRatings": {
+"aggregatedRating": {
+"rating": "--"
+}
+},
+"ratingsDisplayPreference": "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY",
+"campaignId": "8582be64-d5f3-4e4b-8f19-81b26375c508",
+"priceComparisonComms": {}
+},
+"analytics": {
+"screenName": "ux4-home-page",
+"context": "",
+"objectValue": "1390605",
+"impressionObjectName": "impression-similar-restaurant-item-ad",
+"clickObjectName": "click-similar-restaurant-item-ad"
+},
+"cta": {
+"link": "https://www.swiggy.com/city/faridabad/the-tandoori-times-greenfields-fbd-sector-37-rest1390605",
+"text": "RESTAURANT_MENU",
+"type": "DEEPLINK"
+}
+},
+{
+"info": {
+"id": "167097",
+"name": "Kurries Aap ki Khatir",
+"slugs": {
+"city": "Faridabad"
+},
+"cloudinaryImageId": "uddvuyaf0evvn0mlnyzs",
+"locality": "Molarband Extension",
+"areaName": "Badarpur Border",
+"costForTwo": "₹200 for two",
+"cuisines": [
+"North Indian"
+],
+"avgRating": 3.9,
+"parentId": "121998",
+"avgRatingString": "3.9",
+"totalRatingsString": "2.7K+",
+"adTrackingId": "cid=89ca8f85-d4a0-439d-954b-160faf02e373~p=3~adgrpid=89ca8f85-d4a0-439d-954b-160faf02e373#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=167097~bid_price=30~plpr=HOME#SIMILAR_ENTITY~eid=3786d129-9e9f-4aa0-acaf-c28d6767f9d5~srvts=1797093752224~arid=1211479",
+"sla": {
+"deliveryTime": 49,
+"lastMileTravel": 5.6,
+"serviceability": "SERVICEABLE",
+"slaString": "45-50 mins",
+"lastMileTravelString": "5.6 km",
+"iconType": "ICON_TYPE_EMPTY"
+},
+"availability": {
+"nextCloseTime": "2026-12-12 23:00:00",
+"opened": true
+},
+"badges": {},
+"isOpen": true,
+"aggregatedDiscountInfoV2": {},
+"badgesV2": {
+"entityBadges": {
+"imageBased": {},
+"textExtendedBadges": {},
+"textBased": {}
+}
+},
+"cta": {
+"link": "https://www.swiggy.com/city/faridabad/kurries-aap-ki-khatir-molarband-extension-badarpur-border-rest167097",
+"text": "RESTAURANT_MENU",
+"type": "DEEPLINK"
+},
+"differentiatedUi": {
+"displayType": "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
+"differentiatedUiMediaDetails": {
+"mediaType": "ADS_MEDIA_ENUM_IMAGE"
+}
+},
+"reviewsSummary": {},
+"displayType": "RESTAURANT_DISPLAY_TYPE_DEFAULT",
+"restaurantOfferPresentationInfo": {},
+"externalRatings": {
+"aggregatedRating": {
+"rating": "--"
+}
+},
+"ratingsDisplayPreference": "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY",
+"campaignId": "89ca8f85-d4a0-439d-954b-160faf02e373",
+"priceComparisonComms": {}
+},
+"analytics": {
+"screenName": "ux4-home-page",
+"context": "",
+"objectValue": "167097",
+"impressionObjectName": "impression-similar-restaurant-item-ad",
+"clickObjectName": "click-similar-restaurant-item-ad"
+},
+"cta": {
+"link": "https://www.swiggy.com/city/faridabad/kurries-aap-ki-khatir-molarband-extension-badarpur-border-rest167097",
+"text": "RESTAURANT_MENU",
+"type": "DEEPLINK"
+}
+},
+{
+"info": {
+"id": "64388",
+"name": "The Kitchen Exotica",
+"slugs": {
+"city": "Faridabad"
+},
+"cloudinaryImageId": "ro9ezletx21fqgon6bnz",
+"locality": "Dharamveer Market",
+"areaName": "Greenfields_FBD",
+"costForTwo": "₹250 for two",
+"cuisines": [
+"North Indian",
+"Chinese"
+],
+"avgRating": 3.4,
+"parentId": "15849",
+"avgRatingString": "3.4",
+"totalRatingsString": "1.5K+",
+"adTrackingId": "cid=edafcfef-8368-4add-b45c-98872e92a448~p=4~adgrpid=edafcfef-8368-4add-b45c-98872e92a448#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=64388~bid_price=30~plpr=HOME#SIMILAR_ENTITY~eid=3f2b935c-47a3-4172-ae04-e95ed24717c9~srvts=1797093752224~arid=1211479",
+"sla": {
+"deliveryTime": 48,
+"lastMileTravel": 4,
+"serviceability": "SERVICEABLE",
+"slaString": "45-50 mins",
+"lastMileTravelString": "4.0 km",
+"iconType": "ICON_TYPE_EMPTY"
+},
+"availability": {
+"nextCloseTime": "2026-12-12 23:00:00",
+"opened": true
+},
+"badges": {},
+"isOpen": true,
+"aggregatedDiscountInfoV2": {},
+"badgesV2": {
+"entityBadges": {
+"imageBased": {},
+"textExtendedBadges": {},
+"textBased": {}
+}
+},
+"cta": {
+"link": "https://www.swiggy.com/city/faridabad/the-kitchen-exotica-dharamveer-market-greenfields-fbd-rest64388",
+"text": "RESTAURANT_MENU",
+"type": "DEEPLINK"
+},
+"differentiatedUi": {
+"displayType": "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
+"differentiatedUiMediaDetails": {
+"mediaType": "ADS_MEDIA_ENUM_IMAGE"
+}
+},
+"reviewsSummary": {},
+"displayType": "RESTAURANT_DISPLAY_TYPE_DEFAULT",
+"restaurantOfferPresentationInfo": {},
+"externalRatings": {
+"aggregatedRating": {
+"rating": "--"
+}
+},
+"ratingsDisplayPreference": "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY",
+"campaignId": "edafcfef-8368-4add-b45c-98872e92a448",
+"priceComparisonComms": {}
+},
+"analytics": {
+"screenName": "ux4-home-page",
+"context": "",
+"objectValue": "64388",
+"impressionObjectName": "impression-similar-restaurant-item-ad",
+"clickObjectName": "click-similar-restaurant-item-ad"
+},
+"cta": {
+"link": "https://www.swiggy.com/city/faridabad/the-kitchen-exotica-dharamveer-market-greenfields-fbd-rest64388",
+"text": "RESTAURANT_MENU",
+"type": "DEEPLINK"
+}
+},
+{
+"info": {
+"id": "1179501",
+"name": "Anupam Sweet House",
+"slugs": {
+"city": "Faridabad"
+},
+"cloudinaryImageId": "RX_THUMBNAIL/IMAGES/VENDOR/2025/8/20/828755a7-ce52-4bd2-9d25-d09cf968b45d_1179501.jpg",
+"locality": "Greenfields_FBD",
+"areaName": "sector 37",
+"costForTwo": "₹350 for two",
+"cuisines": [
+"Snacks",
+"North Indian"
+],
+"avgRating": 4.1,
+"veg": true,
+"parentId": "3739",
+"avgRatingString": "4.1",
+"totalRatingsString": "86",
+"adTrackingId": "cid=2815ecdc-984a-4a67-9785-99e94a14b42f~p=5~adgrpid=2815ecdc-984a-4a67-9785-99e94a14b42f#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=1179501~bid_price=5~plpr=HOME#SIMILAR_ENTITY~eid=3251d66f-583f-4c8f-ab8f-6f52ec8afd71~srvts=1797093752224~arid=1211479",
+"sla": {
+"deliveryTime": 47,
+"lastMileTravel": 5,
+"serviceability": "SERVICEABLE",
+"slaString": "40-50 mins",
+"lastMileTravelString": "5.0 km",
+"iconType": "ICON_TYPE_EMPTY"
+},
+"availability": {
+"nextCloseTime": "2026-12-12 22:30:00",
+"opened": true
+},
+"badges": {},
+"isOpen": true,
+"aggregatedDiscountInfoV2": {},
+"badgesV2": {
+"entityBadges": {
+"textBased": {},
+"imageBased": {},
+"textExtendedBadges": {}
+}
+},
+"cta": {
+"link": "https://www.swiggy.com/city/faridabad/anupam-sweet-house-greenfields-fbd-sector-37-rest1179501",
+"text": "RESTAURANT_MENU",
+"type": "DEEPLINK"
+},
+"differentiatedUi": {
+"displayType": "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
+"differentiatedUiMediaDetails": {
+"mediaType": "ADS_MEDIA_ENUM_IMAGE"
+}
+},
+"reviewsSummary": {},
+"displayType": "RESTAURANT_DISPLAY_TYPE_DEFAULT",
+"restaurantOfferPresentationInfo": {},
+"externalRatings": {
+"aggregatedRating": {
+"rating": "--"
+}
+},
+"ratingsDisplayPreference": "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY",
+"campaignId": "2815ecdc-984a-4a67-9785-99e94a14b42f",
+"priceComparisonComms": {}
+},
+"analytics": {
+"screenName": "ux4-home-page",
+"context": "",
+"objectValue": "1179501",
+"impressionObjectName": "impression-similar-restaurant-item-ad",
+"clickObjectName": "click-similar-restaurant-item-ad"
+},
+"cta": {
+"link": "https://www.swiggy.com/city/faridabad/anupam-sweet-house-greenfields-fbd-sector-37-rest1179501",
+"text": "RESTAURANT_MENU",
+"type": "DEEPLINK"
+}
+}
+],
+"widgetType": "WIDGET_TYPE_SRW",
+"style": {}
+}
+}
+}
+}
+},
+{
+"card": {
+"card": {
+"@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.SeoContent",
+"title": "About Uttaranchal Foody",
+"description": "<section><h3>Best-Selling Dishes at Uttaranchal Foody</h3><p>Uttaranchal Foody is a popular food destination in Greenfields_FBD, Faridabad, known for serving delicious North Indian food. Customers can order from Uttaranchal Foody for fresh preparation, satisfying portions, and flavorful dishes.</p><h3>Tandoori masala chaap</h3><p>Tandoori masala chaap is one of the popular dishes at Uttaranchal Foody. It is prepared with quality ingredients and offers a satisfying taste for customers ordering from Greenfields_FBD.</p><h3>Shahi paneer</h3><p>Shahi paneer is another preferred item from the menu. It is a good choice for customers looking to enjoy tasty North Indian food in Faridabad.</p><h3>Why Customers Love Ordering from Uttaranchal Foody</h3><p>Customers prefer Uttaranchal Foody for its tasty food, reliable service, quick preparation, and menu choices. The restaurant serves North Indian dishes along with options such as other dry starters, making it suitable for different food preferences.</p><h3>Enjoy Food from Uttaranchal Foody at Home with Swiggy</h3><p>Swiggy makes it easy to order food from Uttaranchal Foody in Faridabad. Customers can browse the menu, choose their favorite dishes, place an order online, make secure payments, track the order live, and enjoy doorstep delivery from Uttaranchal Foody in Greenfields_FBD.</p><h3>Discover More Restaurants in Greenfields_FBD</h3><p>Greenfields_FBD has many restaurants offering different cuisines, snacks, meals, desserts, and beverages. Customers exploring food delivery in Faridabad can discover more restaurants and order their favorite food online through Swiggy.</p></section>"
+}
+}
+},
+{
+"card": {
+"card": {
+"@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.FAQSection",
+"title": "FAQs about Uttaranchal Foody",
+"qnas": [
+{
+"question": "Does Uttaranchal Foody deliver food in Faridabad on Swiggy?",
+"answer": "Yes, Uttaranchal Foody delivers food in Faridabad through Swiggy. Customers can order their favorite dishes online and enjoy doorstep delivery."
+},
+{
+"question": "What is Uttaranchal Foody known for?",
+"answer": "Uttaranchal Foody is known for its popular North Indian dishes."
+},
+{
+"question": "What are the most popular dishes at Uttaranchal Foody?",
+"answer": "Some of the popular dishes at Uttaranchal Foody include Tandoori masala chaap, Shahi paneer, Achari paneer tikka, and Veg. biryani."
+},
+{
+"question": "Does Uttaranchal Foody offer vegetarian options?",
+"answer": "Yes, Uttaranchal Foody offers both options, including 57 vegetarian items."
+},
+{
+"question": "How can I order from Uttaranchal Foody online?",
+"answer": "Customers can open the Swiggy app or website, search for Uttaranchal Foody in Faridabad, browse the menu, add dishes to the cart, and place the order online."
+}
+]
+}
+}
+},
+{
+"card": {
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.RestaurantLicenseInfo",
+"type": "FSSAI",
+"imageId": "fssai_final_edss9i",
+"text": [
+"License No. 23323010002001"
+]
+}
+}
+},
+{
+"card": {
+"card": {
+"@type": "type.googleapis.com/swiggy.presentation.food.v2.RestaurantAddress",
+"name": "Uttaranchal Foody",
+"area": "Greenfields_FBD",
+"completeAddress": "F-8 GROUND FLOOR MAIN TANKI ROAD HARSH VIHAR HARI NAGAR EXT PART III ,BADAR PUR,SARITA VIHAR,South East,Delhi-110044 "
+}
+}
+},
+{
+"card": {
+"card": {
+"@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.PopularSearches",
+"title": "Popular Searches",
+"interlinkingSeoInfo": [
+{
+"title": "Popular Restaurant In Faridabad",
+"links": [
+{
+"label": "Om Sweets & Snacks",
+"url": "https://www.swiggy.com/city/faridabad/om-sweets-and-snacks-sector-81-rest518623"
+},
+{
+"label": "Annapurna Pure Veg",
+"url": "https://www.swiggy.com/city/faridabad/annapurna-pure-veg-nit-rest25780"
+},
+{
+"label": "Punjabi Angithi (Vegorama Group)",
+"url": "https://www.swiggy.com/city/faridabad/punjabi-angithi-vegorama-group--nissan-hut-rest1169199"
+},
+{
+"label": "Pizza Wings",
+"url": "https://www.swiggy.com/city/faridabad/pizza-wings-sector-85-rest1067207"
+},
+{
+"label": "Burger King",
+"url": "https://www.swiggy.com/city/faridabad/burger-king-sco-no-18-rest1028293"
+},
+{
+"label": "Burger Singh(Big Punjabi Burgers)",
+"url": "https://www.swiggy.com/city/faridabad/burger-singh-big-punjabi-burgers--badarpur-rest958097"
+},
+{
+"label": "McDonald's",
+"url": "https://www.swiggy.com/city/faridabad/mcdonalds-amolik-plaza-81-rest966899"
+},
+{
+"label": "Captain Sam'S Pizza",
+"url": "https://www.swiggy.com/city/faridabad/captain-sams-pizza-sector-16-fbd-rest812779"
+},
+{
+"label": "Bakingo",
+"url": "https://www.swiggy.com/city/faridabad/bakingo-ajronda-road-rest415087"
+},
+{
+"label": "Dark Brown",
+"url": "https://www.swiggy.com/city/faridabad/dark-brown-shopping-centre-market-rest21986"
+},
+{
+"label": "Bansal Dhaba",
+"url": "https://www.swiggy.com/city/faridabad/bansal-dhaba-sector-31-rest124519"
+},
+{
+"label": "Bajrang's Bikaner",
+"url": "https://www.swiggy.com/city/faridabad/bajrangs-bikaner-sector-7-rest227362"
+},
+{
+"label": "Wah Bhai Wah",
+"url": "https://www.swiggy.com/city/faridabad/wah-bhai-wah-sector-7-rest85089"
+},
+{
+"label": "California Burrito",
+"url": "https://www.swiggy.com/city/faridabad/california-burrito-sector-12-rest785503"
+},
+{
+"label": "Uncle Chicken - Shawarma, Biryani & Momos",
+"url": "https://www.swiggy.com/city/faridabad/uncle-chicken-shawarma-biryani-and-momos-friends-colony-rest84302"
+},
+{
+"label": "Rollsking",
+"url": "https://www.swiggy.com/city/faridabad/rollsking-sector-15-rest42815"
+},
+{
+"label": "Shama Muradabadi Chicken Corner",
+"url": "https://www.swiggy.com/city/faridabad/shama-muradabadi-chicken-corner-sector-86-rest393329"
+},
+{
+"label": "Bharat Bhojanalaya",
+"url": "https://www.swiggy.com/city/faridabad/bharat-bhojanalaya-nit-rest573131"
+},
+{
+"label": "Rama Bhojnalaya (Original since 1975)",
+"url": "https://www.swiggy.com/city/faridabad/rama-bhojnalaya-original-since-1975--sector-7-rest76444"
+},
+{
+"label": "Pizza Villa",
+"url": "https://www.swiggy.com/city/faridabad/pizza-villa-railway-road-rest675955"
+},
+{
+"label": "Dharma Dhaba",
+"url": "https://www.swiggy.com/city/faridabad/dharma-dhaba-sector-12-rest48811"
+},
+{
+"label": "Subway",
+"url": "https://www.swiggy.com/city/faridabad/subway-main-market-rest963651"
+},
+{
+"label": "La Pino'z Pizza",
+"url": "https://www.swiggy.com/city/faridabad/la-pinoz-pizza-sector-15-rest56999"
+},
+{
+"label": "Star Crust",
+"url": "https://www.swiggy.com/city/faridabad/star-crust-sector-10-rest64361"
+},
+{
+"label": "Milan Sweet House",
+"url": "https://www.swiggy.com/city/faridabad/milan-sweet-house-sector-10-rest60149"
+},
+{
+"label": "Hira Sweets",
+"url": "https://www.swiggy.com/city/faridabad/hira-sweets-sector-20-rest946201"
+},
+{
+"label": "Holy Smoke",
+"url": "https://www.swiggy.com/city/faridabad/holy-smoke-sector-37-rest826426"
+},
+{
+"label": "CsC-Chef Sunrise Cafe",
+"url": "https://www.swiggy.com/city/faridabad/csc-chef-sunrise-cafe-faridabad-town-rest696702"
+},
+{
+"label": "Cruffin Premium - Cakes and Desserts",
+"url": "https://www.swiggy.com/city/faridabad/cruffin-premium-cakes-and-desserts-sector-15-a-rest1035529"
+},
+{
+"label": "Prince Chur Chur Nan wale",
+"url": "https://www.swiggy.com/city/faridabad/prince-chur-chur-nan-wale-faridabad-bypass-road-rest596086"
+},
+{
+"label": "Bikkgane Biryani",
+"url": "https://www.swiggy.com/city/faridabad/bikkgane-biryani-urban-estate-sector-29-rest821109"
+},
+{
+"label": "Sita Ram Diwan Chand",
+"url": "https://www.swiggy.com/city/faridabad/sita-ram-diwan-chand--bptp-park-street-rest1002684"
+},
+{
+"label": "Kake Da Hotel",
+"url": "https://www.swiggy.com/city/faridabad/kake-da-hotel-sector-31-rest631243"
+},
+{
+"label": "Pizza 75",
+"url": "https://www.swiggy.com/city/faridabad/pizza-75-ballabhgarh-rest459149"
+},
+{
+"label": "Taco Bell",
+"url": "https://www.swiggy.com/city/faridabad/taco-bell-sector-81-rest1290315"
+},
+{
+"label": "Milan",
+"url": "https://www.swiggy.com/city/faridabad/milan-sector-46-rest1007762"
+},
+{
+"label": "Milan Sweets & Snacks",
+"url": "https://www.swiggy.com/city/faridabad/milan-sweets-and-snacks-sector-2-rest646926"
+},
+{
+"label": "Apna bhojnalya and Rakesh Cold Drinks",
+"url": "https://www.swiggy.com/city/faridabad/apna-bhojnalya-and-rakesh-cold-drinks-nit-rest51066"
+},
+{
+"label": "Thalairaj Biryani",
+"url": "https://www.swiggy.com/city/faridabad/thalairaj-biryani-food-court-rest785719"
+},
+{
+"label": "Cheesecake & Co.",
+"url": "https://www.swiggy.com/city/faridabad/cheesecake-and-co--sector-15-rest466929"
+},
+{
+"label": "Hareram'S",
+"url": "https://www.swiggy.com/city/faridabad/harerams--near-amolik-chowk-rest994044"
+},
+{
+"label": "Biryani By Kilo",
+"url": "https://www.swiggy.com/city/faridabad/biryani-by-kilo-huda-special-market-rest136346"
+},
+{
+"label": "Theobroma",
+"url": "https://www.swiggy.com/city/faridabad/theobroma-sector-79-rest549060"
+},
+{
+"label": "KFC",
+"url": "https://www.swiggy.com/city/faridabad/kfc-sector-81-rest356223"
+},
+{
+"label": "Haldiram's",
+"url": "https://www.swiggy.com/city/faridabad/haldirams-sector-16-fbd-rest1279655"
+},
+{
+"label": "Pepper's Pizza",
+"url": "https://www.swiggy.com/city/faridabad/peppers-pizza-molarband-school-rd--rest885882"
+},
+{
+"label": "Domino's Pizza",
+"url": "https://www.swiggy.com/city/faridabad/dominos-pizza-town-park-rest28805"
+},
+{
+"label": "Hot N Cheesy",
+"url": "https://www.swiggy.com/city/faridabad/hot-n-cheesy-nit-rest389930"
+},
+{
+"label": "Kashyap chole kulche",
+"url": "https://www.swiggy.com/city/faridabad/kashyap-chole-kulche-sector-21c-rest42620"
+},
+{
+"label": "Salad Days",
+"url": "https://www.swiggy.com/city/faridabad/salad-days-post-office-rest1219428"
+}
+]
+},
+{
+"title": "City Hub Page",
+"links": [
+{
+"label": "Bangalore",
+"url": "https://www.swiggy.com/city/bangalore/order-online"
+},
+{
+"label": "Hyderabad",
+"url": "https://www.swiggy.com/city/hyderabad/order-online"
+},
+{
+"label": "Mumbai",
+"url": "https://www.swiggy.com/city/mumbai/order-online"
+},
+{
+"label": "Chennai",
+"url": "https://www.swiggy.com/city/chennai/order-online"
+},
+{
+"label": "Delhi",
+"url": "https://www.swiggy.com/city/delhi/order-online"
+},
+{
+"label": "Pune",
+"url": "https://www.swiggy.com/city/pune/order-online"
+},
+{
+"label": "Kolkata",
+"url": "https://www.swiggy.com/city/kolkata/order-online"
+},
+{
+"label": "Gurgaon",
+"url": "https://www.swiggy.com/city/gurgaon/order-online"
+},
+{
+"label": "Noida 1",
+"url": "https://www.swiggy.com/city/noida-1/order-online"
+},
+{
+"label": "Kochi",
+"url": "https://www.swiggy.com/city/kochi/order-online"
+},
+{
+"label": "Ahmedabad",
+"url": "https://www.swiggy.com/city/ahmedabad/order-online"
+},
+{
+"label": "Chandigarh",
+"url": "https://www.swiggy.com/city/chandigarh/order-online"
+},
+{
+"label": "Coimbatore",
+"url": "https://www.swiggy.com/city/coimbatore/order-online"
+},
+{
+"label": "Jaipur",
+"url": "https://www.swiggy.com/city/jaipur/order-online"
+},
+{
+"label": "Lucknow",
+"url": "https://www.swiggy.com/city/lucknow/order-online"
+},
+{
+"label": "Thiruvananthapuram",
+"url": "https://www.swiggy.com/city/thiruvananthapuram/order-online"
+},
+{
+"label": "Vizag",
+"url": "https://www.swiggy.com/city/vizag/order-online"
+},
+{
+"label": "Central Goa",
+"url": "https://www.swiggy.com/city/central-goa/order-online"
+},
+{
+"label": "Noida",
+"url": "https://www.swiggy.com/city/noida/order-online"
+},
+{
+"label": "Surat",
+"url": "https://www.swiggy.com/city/surat/order-online"
+},
+{
+"label": "Bhubaneswar",
+"url": "https://www.swiggy.com/city/bhubaneswar/order-online"
+},
+{
+"label": "Indore",
+"url": "https://www.swiggy.com/city/indore/order-online"
+},
+{
+"label": "Nagpur",
+"url": "https://www.swiggy.com/city/nagpur/order-online"
+},
+{
+"label": "Vijayawada",
+"url": "https://www.swiggy.com/city/vijayawada/order-online"
+},
+{
+"label": "Patna",
+"url": "https://www.swiggy.com/city/patna/order-online"
+},
+{
+"label": "Guwahati",
+"url": "https://www.swiggy.com/city/guwahati/order-online"
+},
+{
+"label": "Ludhiana",
+"url": "https://www.swiggy.com/city/ludhiana/order-online"
+},
+{
+"label": "Vadodara",
+"url": "https://www.swiggy.com/city/vadodara/order-online"
+},
+{
+"label": "Mangaluru",
+"url": "https://www.swiggy.com/city/mangaluru/order-online"
+},
+{
+"label": "Mysore",
+"url": "https://www.swiggy.com/city/mysore/order-online"
+},
+{
+"label": "Dehradun",
+"url": "https://www.swiggy.com/city/dehradun/order-online"
+},
+{
+"label": "Faridabad",
+"url": "https://www.swiggy.com/city/faridabad/order-online"
+},
+{
+"label": "Thrissur",
+"url": "https://www.swiggy.com/city/thrissur/order-online"
+},
+{
+"label": "Bhopal",
+"url": "https://www.swiggy.com/city/bhopal/order-online"
+},
+{
+"label": "Rajkot",
+"url": "https://www.swiggy.com/city/rajkot/order-online"
+},
+{
+"label": "Madurai",
+"url": "https://www.swiggy.com/city/madurai/order-online"
+},
+{
+"label": "Kanpur",
+"url": "https://www.swiggy.com/city/kanpur/order-online"
+},
+{
+"label": "Kozhikode",
+"url": "https://www.swiggy.com/city/kozhikode/order-online"
+},
+{
+"label": "Pondicherry",
+"url": "https://www.swiggy.com/city/pondicherry/order-online"
+},
+{
+"label": "Varanasi",
+"url": "https://www.swiggy.com/city/varanasi/order-online"
+},
+{
+"label": "Nashik",
+"url": "https://www.swiggy.com/city/nashik/order-online"
+},
+{
+"label": "Tirupati",
+"url": "https://www.swiggy.com/city/tirupati/order-online"
+},
+{
+"label": "Guntur",
+"url": "https://www.swiggy.com/city/guntur/order-online"
+},
+{
+"label": "Trichy",
+"url": "https://www.swiggy.com/city/trichy/order-online"
+},
+{
+"label": "Kota",
+"url": "https://www.swiggy.com/city/kota/order-online"
+},
+{
+"label": "Raipur",
+"url": "https://www.swiggy.com/city/raipur/order-online"
+},
+{
+"label": "Kollam",
+"url": "https://www.swiggy.com/city/kollam/order-online"
+},
+{
+"label": "Vellore",
+"url": "https://www.swiggy.com/city/vellore/order-online"
+},
+{
+"label": "Ranchi",
+"url": "https://www.swiggy.com/city/ranchi/order-online"
+},
+{
+"label": "Jalandhar",
+"url": "https://www.swiggy.com/city/jalandhar/order-online"
+}
+]
+},
+{
+"title": "Popular Dish Restaurants in Faridabad",
+"links": [
+{
+"label": "Pizza",
+"url": "https://www.swiggy.com/city/faridabad/pizza-dish-restaurants"
+},
+{
+"label": "Burger",
+"url": "https://www.swiggy.com/city/faridabad/burger-dish-restaurants"
+},
+{
+"label": "Roll",
+"url": "https://www.swiggy.com/city/faridabad/roll-dish-restaurants"
+},
+{
+"label": "Biryani",
+"url": "https://www.swiggy.com/city/faridabad/biryani-dish-restaurants"
+},
+{
+"label": "Noodles",
+"url": "https://www.swiggy.com/city/faridabad/noodles-dish-restaurants"
+},
+{
+"label": "Momos",
+"url": "https://www.swiggy.com/city/faridabad/momos-dish-restaurants"
+},
+{
+"label": "Thali",
+"url": "https://www.swiggy.com/city/faridabad/thali-dish-restaurants"
+},
+{
+"label": "Sandwich",
+"url": "https://www.swiggy.com/city/faridabad/sandwich-dish-restaurants"
+},
+{
+"label": "Curry",
+"url": "https://www.swiggy.com/city/faridabad/curry-dish-restaurants"
+},
+{
+"label": "Paratha",
+"url": "https://www.swiggy.com/city/faridabad/paratha-dish-restaurants"
+},
+{
+"label": "Dosa",
+"url": "https://www.swiggy.com/city/faridabad/dosa-dish-restaurants"
+},
+{
+"label": "Other dry starters",
+"url": "https://www.swiggy.com/city/faridabad/other-dry-starters-dish-restaurants"
+},
+{
+"label": "Bhature",
+"url": "https://www.swiggy.com/city/faridabad/bhature-dish-restaurants"
+},
+{
+"label": "Pasta",
+"url": "https://www.swiggy.com/city/faridabad/pasta-dish-restaurants"
+},
+{
+"label": "Chowmein",
+"url": "https://www.swiggy.com/city/faridabad/chowmein-dish-restaurants"
+},
+{
+"label": "Other rice varieties",
+"url": "https://www.swiggy.com/city/faridabad/other-rice-varieties-dish-restaurants"
+},
+{
+"label": "Taco",
+"url": "https://www.swiggy.com/city/faridabad/taco-dish-restaurants"
+},
+{
+"label": "Fried rice",
+"url": "https://www.swiggy.com/city/faridabad/fried-rice-dish-restaurants"
+},
+{
+"label": "Puff",
+"url": "https://www.swiggy.com/city/faridabad/puff-dish-restaurants"
+},
+{
+"label": "Vada pav",
+"url": "https://www.swiggy.com/city/faridabad/vada-pav-dish-restaurants"
+},
+{
+"label": "Kachori",
+"url": "https://www.swiggy.com/city/faridabad/kachori-dish-restaurants"
+},
+{
+"label": "Sweets",
+"url": "https://www.swiggy.com/city/faridabad/sweets-dish-restaurants"
+},
+{
+"label": "Idli",
+"url": "https://www.swiggy.com/city/faridabad/idli-dish-restaurants"
+},
+{
+"label": "Tikki",
+"url": "https://www.swiggy.com/city/faridabad/tikki-dish-restaurants"
+},
+{
+"label": "Garlic bread",
+"url": "https://www.swiggy.com/city/faridabad/garlic-bread-dish-restaurants"
+},
+{
+"label": "Cake",
+"url": "https://www.swiggy.com/city/faridabad/cake-dish-restaurants"
+},
+{
+"label": "Roti",
+"url": "https://www.swiggy.com/city/faridabad/roti-dish-restaurants"
+},
+{
+"label": "Shawarma",
+"url": "https://www.swiggy.com/city/faridabad/shawarma-dish-restaurants"
+},
+{
+"label": "Pav bhaji",
+"url": "https://www.swiggy.com/city/faridabad/pav-bhaji-dish-restaurants"
+},
+{
+"label": "Chaap",
+"url": "https://www.swiggy.com/city/faridabad/chaap-dish-restaurants"
+},
+{
+"label": "Kulcha",
+"url": "https://www.swiggy.com/city/faridabad/kulcha-dish-restaurants"
+},
+{
+"label": "Pie",
+"url": "https://www.swiggy.com/city/faridabad/pie-dish-restaurants"
+},
+{
+"label": "Burrito",
+"url": "https://www.swiggy.com/city/faridabad/burrito-dish-restaurants"
+},
+{
+"label": "Soft drinks",
+"url": "https://www.swiggy.com/city/faridabad/soft-drinks-dish-restaurants"
+},
+{
+"label": "Salad",
+"url": "https://www.swiggy.com/city/faridabad/salad-dish-restaurants"
+},
+{
+"label": "Fries",
+"url": "https://www.swiggy.com/city/faridabad/fries-dish-restaurants"
+},
+{
+"label": "Maggi",
+"url": "https://www.swiggy.com/city/faridabad/maggi-dish-restaurants"
+},
+{
+"label": "Ice cream",
+"url": "https://www.swiggy.com/city/faridabad/ice-cream-dish-restaurants"
+},
+{
+"label": "Platter",
+"url": "https://www.swiggy.com/city/faridabad/platter-dish-restaurants"
+},
+{
+"label": "Poori (Breakfast)",
+"url": "https://www.swiggy.com/city/faridabad/poori-breakfast--dish-restaurants"
+},
+{
+"label": "Uttapam",
+"url": "https://www.swiggy.com/city/faridabad/uttapam-dish-restaurants"
+},
+{
+"label": "Wings",
+"url": "https://www.swiggy.com/city/faridabad/wings-dish-restaurants"
+},
+{
+"label": "Cold coffee",
+"url": "https://www.swiggy.com/city/faridabad/cold-coffee-dish-restaurants"
+},
+{
+"label": "Khichdi",
+"url": "https://www.swiggy.com/city/faridabad/khichdi-dish-restaurants"
+},
+{
+"label": "Pulao",
+"url": "https://www.swiggy.com/city/faridabad/pulao-dish-restaurants"
+},
+{
+"label": "Manchurian",
+"url": "https://www.swiggy.com/city/faridabad/manchurian-dish-restaurants"
+},
+{
+"label": "Sub",
+"url": "https://www.swiggy.com/city/faridabad/sub-dish-restaurants"
+},
+{
+"label": "Shake",
+"url": "https://www.swiggy.com/city/faridabad/shake-dish-restaurants"
+},
+{
+"label": "Samosa",
+"url": "https://www.swiggy.com/city/faridabad/samosa-dish-restaurants"
+},
+{
+"label": "Rasgulla",
+"url": "https://www.swiggy.com/city/faridabad/rasgulla-dish-restaurants"
+}
+]
+},
+{
+"title": "Top QSR & Chains in Faridabad",
+"links": [
+{
+"label": "Haldiram's",
+"url": "https://www.swiggy.com/city/faridabad/haldirams"
+},
+{
+"label": "Rollsking",
+"url": "https://www.swiggy.com/city/faridabad/rollsking"
+},
+{
+"label": "California Burrito",
+"url": "https://www.swiggy.com/city/faridabad/california-burrito"
+},
+{
+"label": "Thalairaj Biryani",
+"url": "https://www.swiggy.com/city/faridabad/thalairaj-biryani"
+},
+{
+"label": "Captain Sam'S Pizza",
+"url": "https://www.swiggy.com/city/faridabad/captain-sams-pizza"
+},
+{
+"label": "La Pino'z Pizza",
+"url": "https://www.swiggy.com/city/faridabad/la-pinoz-pizza"
+},
+{
+"label": "Biryani Blues",
+"url": "https://www.swiggy.com/city/faridabad/biryani-blues"
+},
+{
+"label": "Rolling Fresh",
+"url": "https://www.swiggy.com/city/faridabad/rolling-fresh"
+},
+{
+"label": "Sagar Ratna",
+"url": "https://www.swiggy.com/city/faridabad/sagar-ratna"
+},
+{
+"label": "Khadak Singh Da Dhaba",
+"url": "https://www.swiggy.com/city/faridabad/khadak-singh-da-dhaba"
+},
+{
+"label": "Charcoal Eats - Biryani & Beyond",
+"url": "https://www.swiggy.com/city/faridabad/charcoal-eats-biryani-and-beyond"
+},
+{
+"label": "Samosa Party",
+"url": "https://www.swiggy.com/city/faridabad/samosa-party"
+},
+{
+"label": "Gianis - Ice Cream, Shakes & Sundaes",
+"url": "https://www.swiggy.com/city/faridabad/gianis-ice-cream-shakes-and-sundaes"
+},
+{
+"label": "Nazeer Foods",
+"url": "https://www.swiggy.com/city/faridabad/nazeer-foods"
+},
+{
+"label": "Third Wave Coffee",
+"url": "https://www.swiggy.com/city/faridabad/third-wave-coffee"
+},
+{
+"label": "House of Biryan- Biryani, Kepsa and More (HOB)",
+"url": "https://www.swiggy.com/city/faridabad/house-of-biryan-biryani-kepsa-and-more-hob-"
+},
+{
+"label": "Burgrill - OG's Of Grilled Burger",
+"url": "https://www.swiggy.com/city/faridabad/burgrill-ogs-of-grilled-burger"
+},
+{
+"label": "Nirula's",
+"url": "https://www.swiggy.com/city/faridabad/nirulas"
+},
+{
+"label": "IGP Cakes",
+"url": "https://www.swiggy.com/city/faridabad/igp-cakes"
+},
+{
+"label": "Vadilal Ice Creams",
+"url": "https://www.swiggy.com/city/faridabad/vadilal-ice-creams"
+},
+{
+"label": "The Waffle Co.",
+"url": "https://www.swiggy.com/city/faridabad/the-waffle-co-"
+},
+{
+"label": "The Betel Leaf Co - PAAN Originally from Bangalore",
+"url": "https://www.swiggy.com/city/faridabad/the-betel-leaf-co-paan-originally-from-bangalore"
+},
+{
+"label": "Giani Ice Cream",
+"url": "https://www.swiggy.com/city/faridabad/giani-ice-cream"
+},
+{
+"label": "Havmor Ice Cream",
+"url": "https://www.swiggy.com/city/faridabad/havmor-ice-cream"
+},
+{
+"label": "Xero Degrees",
+"url": "https://www.swiggy.com/city/faridabad/xero-degrees"
+},
+{
+"label": "The Burger company",
+"url": "https://www.swiggy.com/city/faridabad/the-burger-company"
+},
+{
+"label": "Doner & Gyros - Salad, Shawarma, Falafel House",
+"url": "https://www.swiggy.com/city/faridabad/doner-and-gyros-salad-shawarma-falafel-house"
+},
+{
+"label": "New York Waffles & Dinges",
+"url": "https://www.swiggy.com/city/faridabad/new-york-waffles-and-dinges"
+},
+{
+"label": "Bella Napoli",
+"url": "https://www.swiggy.com/city/faridabad/bella-napoli"
+},
+{
+"label": "Chicago Pizza",
+"url": "https://www.swiggy.com/city/faridabad/chicago-pizza"
+},
+{
+"label": "IGP sweets",
+"url": "https://www.swiggy.com/city/faridabad/igp-sweets"
+},
+{
+"label": "Starboy Shakes",
+"url": "https://www.swiggy.com/city/faridabad/starboy-shakes"
+},
+{
+"label": "Starboy Pizza & Shakes",
+"url": "https://www.swiggy.com/city/faridabad/starboy-pizza-and-shakes"
+},
+{
+"label": "Wakka Makka Chinese",
+"url": "https://www.swiggy.com/city/faridabad/wakka-makka-chinese"
+},
+{
+"label": "Miami Waffles & Jawbreakers",
+"url": "https://www.swiggy.com/city/faridabad/miami-waffles-and-jawbreakers"
+},
+{
+"label": "Big Fat Monk",
+"url": "https://www.swiggy.com/city/faridabad/big-fat-monk"
+},
+{
+"label": "Mealy - Your Everyday Meal",
+"url": "https://www.swiggy.com/city/faridabad/mealy-your-everyday-meal"
+},
+{
+"label": "Momo Guy",
+"url": "https://www.swiggy.com/city/faridabad/momo-guy"
+},
+{
+"label": "Sassy Indian - Curries & Kebabs",
+"url": "https://www.swiggy.com/city/faridabad/sassy-indian-curries-and-kebabs"
+},
+{
+"label": "Kaati Zone Rolls & Wraps",
+"url": "https://www.swiggy.com/city/faridabad/kaati-zone-rolls-and-wraps"
+},
+{
+"label": "Bowllit",
+"url": "https://www.swiggy.com/city/faridabad/bowllit"
+},
+{
+"label": "Khichdi In A Bowl",
+"url": "https://www.swiggy.com/city/faridabad/khichdi-in-a-bowl"
+},
+{
+"label": "Slurpy Shakes",
+"url": "https://www.swiggy.com/city/faridabad/slurpy-shakes"
+},
+{
+"label": "Burger It Up",
+"url": "https://www.swiggy.com/city/faridabad/burger-it-up"
+},
+{
+"label": "Seoul Fried Chicken",
+"url": "https://www.swiggy.com/city/faridabad/seoul-fried-chicken"
+},
+{
+"label": "Winners Pizza (Fresh Dough)",
+"url": "https://www.swiggy.com/city/faridabad/winners-pizza-fresh-dough-"
+}
+]
+}
+]
+}
+}
+},
+{
+"card": {
+"card": {
+"@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.SeoFooter",
+"socialLinks": [
+{
+"label": "Linkedin",
+"url": "https://www.linkedin.com/company/swiggy-in/"
+},
+{
+"label": "Instagram",
+"url": "https://www.instagram.com/swiggyindia/?hl=en"
+},
+{
+"label": "Facebook",
+"url": "https://www.facebook.com/swiggy.in/"
+},
+{
+"label": "Pinterest",
+"url": "https://in.pinterest.com/swiggyindia/"
+},
+{
+"label": "Twitter",
+"url": "https://twitter.com/Swiggy?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor"
+}
+]
+}
+}
+},
+{
+"card": {
+"card": {
+"@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.AppInstallLinks",
+"title": "For better experience,download the Swiggy app now",
+"androidAppImage": "portal/m/play_store.png",
+"androidAppLink": "https://play.google.com/store/apps/details?id=in.swiggy.android&referrer=utm_source%3Dswiggy%26utm_medium%3Dheader",
+"iosAppImage": "portal/m/app_store.png",
+"iosAppLink": "https://itunes.apple.com/in/app/id989540920?referrer=utm_source%3Dswiggy%26utm_medium%3Dhomepage"
+}
+}
+},
+{
+"card": {
+"card": {
+"@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.PageMetaInfo",
+"title": "Order from Uttaranchal Foody online in Faridabad | Swiggy",
+"description": "Order Online from Uttaranchal Foody in Greenfields_FBD, Faridabad for delicious North Indian food. Enjoy fast delivery with Swiggy.",
+"keywords": "Uttaranchal Foody, Greenfields_FBD, Faridabad, North Indian, food delivery, order food online"
+}
+}
+}
+]
+}
+}
+}
+}
+],
+"firstOffsetRequest": true,
+"isQCLink": false
+},
+"tid": "eyJLSUQiOiIyIiwiYWxnIjoiSFMyNTYiLCJ0eXAiOiJKV1QifQ.eyJleHAiOjE3OTcwOTYxMzYsImlhdCI6MTc5NzA5MjUzNiwic2Vzc2lvbl9kYXRhIjoiQVRteWtlTlFOM2luUlhHeWNXMklGSTNSOElmTXRmWGF0TkhFYkpkaVRwUEdqRDBVMWtZUVJhUCtieXFtZDhkeGgyWktjR3R0Q3R1amVKK0JJS05helM5dVpJcGIzWkZoNGhNVkx6eWtlS3ljL1V0bkZiU0laS1FZTDFIUlZiUkFOdmpXNFFDMGJ6cWgzMjFDTVBQN2hhTmFuMVlJeFlFWXRVYWlWTHRLcnF4eFFuTXl3cnBkL2QrVDBBY0R2bVg1MDdqRUxEWDZOTG5kYTdnb2JiM2Yvdz09Iiwic2lkIjoidjl4NjhiNTk0MDEtOTE5Ny00ZmQxLWFjYzktMTE3ZjZhMjViIiwic3ViIjoiMWQzNGM3MmUtNDFiOS00MzJlLTllMzEtOWRjNmEzZGM2ZWU5IiwidXNlcl9pZCI6IjAifQ.lrhIC7tUe_U_y_IAGSRNwiqIxhFesAIDQksj9KSZbxc",
+"sid": "v9x68b59401-9197-4fd1-acc9-117f6a25b",
+"deviceId": "0b8710a5-9661-d947-c394-d6e1b56a4c93",
+"csrfToken": "LtuFkwGdM1gq-tWRqPS8tkUuu9rN5QjN_UTfejlY"
+}

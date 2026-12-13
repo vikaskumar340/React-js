@@ -9,12 +9,12 @@ console.log("header rendered");
 const isOnline = useOnlineStatus();
 
   return (
-    <div className="header">
-      <div className="logo-section">
-        <img className="logo" src={new URL('../../assets/imgs/food-logo.jpg', import.meta.url).href} />
+    <div className="flex h-20 justify-between shadow-lg gap-8 px-4 sm:px-6 bg-blue-600 ">
+      <div className="flex h-full ">
+        <img className="h-20 w-30 object-contain rounded"  src={new URL('../../assets/imgs/food-logo.jpg', import.meta.url).href} />
       </div>
-      <div className="nav-items">
-        <ul>
+      <div className="nav-items items-center  flex p-2 text-white font-bold ">
+        <ul className="flex justify-center px-4 gap-3">
           <li>Online Status: {isOnline ? '🟢' :'🔴'}</li>
           <li> <Link to="/"> Home </Link></li>
           <li> <Link to="/about?name=vikas"> About Us </Link></li>
