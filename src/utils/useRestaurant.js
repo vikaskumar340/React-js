@@ -15,7 +15,8 @@ const useRestaurant = () => {
 
 
             const resData = await data.json();
-            let restaurants = resData?.data?.cards?.[1]?.card?.card?.gridElements?.infoWithStyle?.restaurants || [];
+            let restaurants = resData?.data?.cards?.[2]?.card?.card?.gridElements?.infoWithStyle?.restaurants || [];
+            // console.log(restaurants);
             setRestaurants(restaurants);
             
         } catch (e) {
